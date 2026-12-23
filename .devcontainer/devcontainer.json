@@ -1,14 +1,12 @@
 {
-  "name": "NUMOTIX Studio Codespace",
-  "image": "mcr.microsoft.com/devcontainers/javascript-node:20",
+  "name": "NUMOTIX Studio (Full React)",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-20-bullseye",
+  "forwardPorts": [5173],
   "postCreateCommand": "npm install",
-  "forwardPorts": [
-    5173
-  ],
   "portsAttributes": {
     "5173": {
-      "label": "NUMOTIX Studio Preview",
-      "onAutoForward": "openPreview"
+      "label": "NUMOTIX Studio",
+      "onAutoForward": "notify"
     }
   }
 }

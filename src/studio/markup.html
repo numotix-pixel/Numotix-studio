@@ -1,0 +1,1901 @@
+<div class="app-shell v20-hide-tools v20-hide-panel v20-hide-bottom" id="appShell">
+  <!-- V0.9 Authentic NUMOTIX Creative Cloud Menu Bar -->
+  <div class="adobe-menubar" id="adobeMenuBar" role="menubar">
+    <div class="am-wrap" data-menu="file">
+      <button class="am-trigger">File</button>
+      <div class="am-menu">
+        <button class="am-item" data-cmd="new-doc"><span>New Document...</span><span class="am-sc">Ctrl+N</span></button>
+        <button class="am-item" data-cmd="place-photo"><span>Place Embedded Photo...</span><span class="am-sc">IMG</span></button>
+        <div class="am-div"></div>
+        <button class="am-item" data-cmd="open-proj"><span>Open Project (.json)</span><span class="am-sc">Ctrl+O</span></button>
+        <button class="am-item" data-cmd="save-proj"><span>Save Project (.json)</span><span class="am-sc">Ctrl+S</span></button>
+        <div class="am-div"></div>
+        <button class="am-item" data-cmd="copy-svg"><span>Copy Vector SVG Code</span><span class="am-sc">SVG</span></button>
+        <button class="am-item" data-cmd="copy-css"><span>Copy Layer CSS Specs</span><span class="am-sc">CSS</span></button>
+        <button class="am-item" data-cmd="export"><span>Export As (PNG/PDF/SVG)...</span><span class="am-sc">Ctrl+E</span></button>
+      </div>
+    </div>
+    <div class="am-wrap" data-menu="edit">
+      <button class="am-trigger">Edit</button>
+      <div class="am-menu">
+        <button class="am-item" data-cmd="undo"><span>Undo</span><span class="am-sc">Ctrl+Z</span></button>
+        <button class="am-item" data-cmd="redo"><span>Redo</span><span class="am-sc">Ctrl+Shift+Z</span></button>
+        <div class="am-div"></div>
+        <button class="am-item" data-cmd="dup"><span>Duplicate Layer</span><span class="am-sc">Ctrl+J</span></button>
+        <button class="am-item" data-cmd="flip-h"><span>Transform: Flip Horizontal</span><span class="am-sc">⇄</span></button>
+        <button class="am-item" data-cmd="flip-v"><span>Transform: Flip Vertical</span><span class="am-sc">⇅</span></button>
+        <div class="am-div"></div>
+        <button class="am-item" data-cmd="fill-fg"><span>Fill Background with FG Color</span><span class="am-sc">G</span></button>
+        <button class="am-item" data-cmd="clear-sel"><span>Deselect / Clear</span><span class="am-sc">Esc</span></button>
+      </div>
+    </div>
+    <div class="am-wrap" data-menu="image">
+      <button class="am-trigger">Image</button>
+      <div class="am-menu">
+        <button class="am-item" data-cmd="levels"><span>Adjustments: Levels (Histogram)...</span><span class="am-sc">Ctrl+L</span></button>
+        <button class="am-item" data-cmd="color-balance"><span>Adjustments: Color Balance...</span><span class="am-sc">Ctrl+B</span></button>
+        <button class="am-item" data-cmd="auto-tone"><span>Auto Tone &amp; Enhance</span><span class="am-sc">Auto</span></button>
+        <button class="am-item" data-cmd="remove-bg"><span>Remove Background Studio...</span><span class="am-sc">AI</span></button>
+        <div class="am-div"></div>
+        <button class="am-item" data-cmd="rot-cw"><span>Canvas Rotation: 90° CW</span><span class="am-sc">↻</span></button>
+        <button class="am-item" data-cmd="rot-ccw"><span>Canvas Rotation: 90° CCW</span><span class="am-sc">↺</span></button>
+        <button class="am-item" data-cmd="cmyk-toggle"><span>Mode: Toggle CMYK Soft-Proof</span><span class="am-sc">Print</span></button>
+      </div>
+    </div>
+    <div class="am-wrap" data-menu="layer">
+      <button class="am-trigger">Layer</button>
+      <div class="am-menu">
+        <button class="am-item" data-cmd="new-text"><span>New Type Layer</span><span class="am-sc">T</span></button>
+        <button class="am-item" data-cmd="new-shape"><span>New Vector Shape</span><span class="am-sc">U</span></button>
+        <button class="am-item" data-cmd="layer-fx"><span>Layer Styles (fx) &amp; Mask...</span><span class="am-sc">fx</span></button>
+        <div class="am-div"></div>
+        <button class="am-item" data-cmd="adj-bw"><span>New Adjustment: Black &amp; White</span><span class="am-sc">Adj</span></button>
+        <button class="am-item" data-cmd="adj-duotone"><span>New Adjustment: Gold Duotone</span><span class="am-sc">Adj</span></button>
+        <button class="am-item" data-cmd="adj-contrast"><span>New Adjustment: High Contrast</span><span class="am-sc">Adj</span></button>
+        <div class="am-div"></div>
+        <button class="am-item" data-cmd="group"><span>Group / Ungroup Layers</span><span class="am-sc">Ctrl+G</span></button>
+        <button class="am-item" data-cmd="mirror-reflect"><span>Create Floor Reflection</span><span class="am-sc">FX</span></button>
+        <button class="am-item" data-cmd="watermark"><span>Add Tiled Watermark Grid</span><span class="am-sc">WM</span></button>
+        <button class="am-item" data-cmd="insert-logo"><span>Stamp NUMOTIX Logo</span><span class="am-sc">Logo</span></button>
+        <div class="am-div"></div>
+        <button class="am-item" data-cmd="flatten"><span>Flatten Image (Merge All)</span><span class="am-sc">Flat</span></button>
+      </div>
+    </div>
+    <div class="am-wrap" data-menu="filter">
+      <button class="am-trigger">Filter</button>
+      <div class="am-menu">
+        <button class="am-item" data-cmd="flt-gaussian"><span>Blur: Gaussian Blur</span><span class="am-sc">FX</span></button>
+        <button class="am-item" data-cmd="flt-motion"><span>Blur: Motion Blur</span><span class="am-sc">FX</span></button>
+        <button class="am-item" data-cmd="flt-sharpen"><span>Sharpen: Unsharp Mask</span><span class="am-sc">FX</span></button>
+        <div class="am-div"></div>
+        <button class="am-item" data-cmd="flt-duotone"><span>Stylize: Duotone Gold</span><span class="am-sc">FX</span></button>
+        <button class="am-item" data-cmd="flt-glitch"><span>Distort: Glitch RGB Split</span><span class="am-sc">FX</span></button>
+        <button class="am-item" data-cmd="flt-pixelate"><span>Pixelate: Mosaic</span><span class="am-sc">FX</span></button>
+        <button class="am-item" data-cmd="flt-emboss"><span>Stylize: Emboss 3D</span><span class="am-sc">FX</span></button>
+        <button class="am-item" data-cmd="flt-noise"><span>Noise: Add Film Grain</span><span class="am-sc">FX</span></button>
+      </div>
+    </div>
+    <div class="am-wrap" data-menu="view">
+      <button class="am-trigger">View</button>
+      <div class="am-menu">
+        <button class="am-item" data-cmd="zoom-in"><span>Zoom In</span><span class="am-sc">+</span></button>
+        <button class="am-item" data-cmd="zoom-out"><span>Zoom Out</span><span class="am-sc">-</span></button>
+        <button class="am-item" data-cmd="zoom-fit"><span>Fit on Screen</span><span class="am-sc">Ctrl+0</span></button>
+        <div class="am-div"></div>
+        <button class="am-item" data-cmd="toggle-rulers"><span>Rulers &amp; Guides</span><span class="am-sc">Ctrl+R</span></button>
+        <button class="am-item" data-cmd="toggle-grid"><span>Rule of Thirds Grid</span><span class="am-sc">Grid</span></button>
+        <button class="am-item" data-cmd="toggle-bleed"><span>Print Bleed Guides</span><span class="am-sc">Bleed</span></button>
+        <button class="am-item" data-cmd="toggle-preview"><span>Clean Preview Mode</span><span class="am-sc">Tab</span></button>
+        <div class="am-div"></div>
+        <button class="am-item" data-cmd="cmd-palette"><span>Command Palette Search</span><span class="am-sc">Ctrl+K</span></button>
+        <button class="am-item" data-cmd="fullscreen"><span>Toggle Fullscreen Canvas</span><span class="am-sc">F</span></button>
+        <button class="am-item" data-cmd="auto-enhance"><span>Auto Tone & Contrast (Photo)</span><span class="am-sc"></span></button>
+        <button class="am-item" data-cmd="duotone"><span>Duotone / Gradient Map Studio</span><span class="am-sc"></span></button>
+        <button class="am-item" data-cmd="transform"><span>Free Transform & Perspective</span><span class="am-sc"></span></button>
+        <button class="am-item" data-cmd="pattern"><span>Seamless Pattern Generator</span><span class="am-sc"></span></button>
+        <button class="am-item" data-cmd="extract-palette"><span>Extract Brand Palette from Photo</span><span class="am-sc"></span></button>
+        <button class="am-item" data-cmd="batch-export"><span>Batch Multi-Size Social Export</span><span class="am-sc"></span></button>
+        <button class="am-item" data-cmd="shortcuts"><span>Keyboard Shortcuts Guide</span><span class="am-sc">?</span></button>
+      </div>
+    </div>
+    <span class="adobe-info-readout" id="adobeInfoReadout">X: 0  Y: 0 · RGB · 72 ppi</span>
+  </div>
+
+  <!-- Top Bar -->
+  <header class="topbar">
+    <div class="brand-group">
+      <div class="brand-logo">
+        <div class="brand-mark" style="background:#000;border:1px solid rgba(0,212,255,0.35);padding:0;overflow:hidden" aria-hidden="true">
+          <img src="data:image/png;base64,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" alt="NUMOTIX" style="width:100%;height:100%;object-fit:contain;display:block">
+        </div>
+        <span>NUMOTIX Studio</span>
+      </div>
+      <div class="privacy-pill" id="desktopPrivacyPill">
+        <span class="privacy-dot"></span>
+        <span data-i18n="badge">NUMOTIX Studio V2.0 · 100% Private — Zero Uploads</span>
+      </div>
+    </div>
+
+    <!-- NUMOTIX Unified Creative Suite Switcher -->
+    <div class="studio-switcher" id="studioSwitcher" role="tablist" aria-label="NUMOTIX Suite">
+      <button class="studio-pill active" data-studio="pixel"><span class="adobe-badge ps" style="background:#041A26;color:#00D4FF;border-color:#00D4FF">Nx</span><span>PixelForge</span></button>
+      <button class="studio-pill" data-studio="vector"><span class="adobe-badge ai" style="background:#1A102E;color:#A78BFA;border-color:#A78BFA">Vx</span><span>VectorCore</span></button>
+      <button class="studio-pill" data-studio="lightroom"><span class="adobe-badge lr" style="background:#06231B;color:#34D399;border-color:#34D399">Lx</span><span>LuminaLab</span></button>
+    </div>
+
+    <div class="topbar-actions">
+      <button class="v20-toggle-btn" id="btnToggleTools" title="Show/Hide Tools (Tab)">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+        <span data-v20="tools">Tools</span>
+      </button>
+      <button class="v20-toggle-btn" id="btnTogglePanel" title="Show/Hide Inspector Panel">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="9" y1="3" x2="9" y2="21"/></svg>
+        <span data-v20="panel">Panel</span>
+      </button>
+      <button class="v20-toggle-btn" id="btnToggleBottom" title="Show/Hide Artboards & AI Bar">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="15" x2="21" y2="15"/></svg>
+        <span data-v20="aiBar">AI</span>
+      </button>
+      <button class="v20-toggle-btn" id="btnCmdPaletteOpen" title="Command Palette (Ctrl+K)">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <span>Ctrl+K</span>
+      </button>
+      <button class="icon-btn" id="btnRealFullscreen" title="Full Screen Mode (F)" aria-label="Full Screen">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+      </button>
+      <button class="top-pill-btn" id="btnNewDocOpen" title="New Document (Ctrl+N)">+ New</button>
+      <button class="top-pill-btn" id="btnHistoryOpen" title="History Panel">History</button>
+      <button class="icon-btn" id="btnUndo" title="Undo (Ctrl+Z)" aria-label="Undo">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7v6h6"/><path d="M21 17a9 9 0 0 0-9-9 9 9 0 0 0-6 2.3L3 13"/></svg>
+      </button>
+      <button class="icon-btn" id="btnRedo" title="Redo (Ctrl+Shift+Z)" aria-label="Redo">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 7v6h-6"/><path d="M3 17a9 9 0 0 1 9-9 9 9 0 0 1 6 2.3L21 13"/></svg>
+      </button>
+      <button class="pill-btn" id="btnLang" title="Switch Arabic / English">AR</button>
+      <button class="icon-btn" id="btnTheme" title="Dark / Light Theme" aria-label="Toggle Theme">
+        <svg id="iconSun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        <svg id="iconMoon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+      </button>
+      <button class="icon-btn pro-only" id="btnAiSettings" title="AI Settings (Gemini BYOK)" aria-label="AI Settings">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3Z"/></svg>
+      </button>
+      <button class="icon-btn" id="btnProjectsOpen" title="My Saved Projects">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+      </button>
+      <button class="pill-btn primary" id="btnExportOpen">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        <span data-i18n="export">Export</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-privacy-strip">
+    <div style="display:flex;align-items:center;gap:5px;min-width:0;overflow:hidden">
+      <span class="privacy-dot"></span>
+      <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap" data-i18n="badge">NUMOTIX Studio V2.0 · 100% Private — Zero Uploads</span>
+    </div>
+  </div>
+
+  <main class="workspace">
+    <!-- Desktop Tool Rail -->
+    <nav class="tool-rail" aria-label="Studio Tools">
+      <button class="rail-btn active" data-tab="canvas">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+        <span data-i18n="tabCanvas">Canvas</span>
+      </button>
+      <button class="rail-btn" data-tab="photo">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
+        <span data-i18n="tabPhoto">Pixel</span>
+      </button>
+      <button class="rail-btn" data-tab="text">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg>
+        <span data-i18n="tabText">Text</span>
+      </button>
+      <button class="rail-btn" data-tab="shapes">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 3l9 16H3Z"/></svg>
+        <span data-i18n="tabShapes">Vector</span>
+      </button>
+      <button class="rail-btn" data-tab="draw">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/></svg>
+        <span data-i18n="tabDraw">Pen</span>
+      </button>
+      <button class="rail-btn" data-tab="brand">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
+        <span data-i18n="tabBrand">Brand</span>
+      </button>
+      <button class="rail-btn" data-tab="layers">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 12 12 17 22 12"/><polyline points="2 17 12 22 22 17"/></svg>
+        <span data-i18n="tabLayers">Layers</span>
+      </button>
+      <button class="rail-btn" data-tab="templates">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+        <span data-i18n="tabTemplates">Presets</span>
+      </button>
+    </nav>
+
+    <!-- Contextual Inspector Panel -->
+    <aside class="inspector-panel" id="inspectorPanel">
+      <div class="sheet-grabber"></div>
+      <div class="panel-header">
+        <span class="panel-title" id="panelTitle">Canvas & Size</span>
+        <button class="icon-btn panel-close-mobile" id="btnCloseMobilePanel" aria-label="Close Panel">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="panel-body" id="panelBody"></div>
+    </aside>
+
+    <!-- Stage & AI Bar -->
+    <section class="stage-column">
+      <div class="stage-toolbar">
+        <div class="stage-toolbar-group">
+          <span id="canvasDimLabel">1080 × 1080</span>
+          <button class="mini-btn active" id="btnSnapToggle" title="Snap Guides"><span data-i18n="snap">Snap</span></button>
+          <button class="mini-btn" id="btnGridToggle" title="Rule of Thirds Grid"><span data-i18n="grid">Grid</span></button>
+          <button class="mini-btn pro-only" id="btnBleedToggle" title="Print Bleed & Safe Margins"><span data-i18n="bleed">Bleed</span></button>
+          <button class="mini-btn pro-only" id="btnRulersToggle" title="Rulers & Guides"><span data-i18n="rulers">Rulers</span></button>
+          <button class="mini-btn pro-only" id="btnRotateViewReset" style="display:none" title="Reset View Rotation">0°</button>
+          <button class="mini-btn" id="btnCmykProofBadge" style="display:none;border-color:#D4AF37;color:#D4AF37" title="Toggle CMYK Print Soft-Proof">CMYK Proof</button>
+          <button class="mini-btn" id="btnSplitCompare" style="display:none" title="Before / After Split">Split</button>
+          <button class="mini-btn pro-only" id="btnPlayMotion" title="Play Reels Animation">Play</button>
+          <button class="mini-btn" id="btnCompareOriginal" style="display:none" data-i18n="holdCompare">Hold: Original</button>
+          <button class="mini-btn active" id="btnFinishPen" style="display:none" data-i18n="finishPen">Finish Path</button>
+          <div class="ps-options-inline" id="psInlineOpts">
+            <span>Size <b id="psBrushSzLbl">18</b>px</span>
+            <input type="range" id="psBrushSzRange" min="4" max="80" value="18">
+          </div>
+        </div>
+
+        <div class="stage-toolbar-group">
+          <button class="mini-btn" id="btnPreviewToggle" title="Clean Preview (Tab)" data-i18n="preview">Preview</button>
+          <button class="mini-btn" id="btnZoomOut" aria-label="Zoom Out">-</button>
+          <span id="zoomLabel" style="min-width:36px;text-align:center;font-variant-numeric:tabular-nums">100%</span>
+          <button class="mini-btn" id="btnZoomIn" aria-label="Zoom In">+</button>
+          <button class="mini-btn" id="btnZoomFit" data-i18n="fit">Fit</button>
+        </div>
+      </div>
+
+      <div class="quick-tools-strip" id="quickToolsStrip">
+        <button class="qt-pill" id="qtPsTools" style="border-color:rgba(10,132,255,0.5);background:rgba(10,132,255,0.12)"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 17.5h7M17.5 14v7"/></svg><span>Pro Tools</span></button>
+        <div class="ps-active-pill" id="psActivePill"><span id="psActiveLabel">Tool</span><button id="btnPsToolDone">Done (V)</button></div>
+        <button class="qt-pill" id="qtProColors"><span class="qt-dot"></span><span>Pro Colors</span></button>
+        <button class="qt-pill accent" id="qtRemoveBg"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 3v4M3 5h4M6 17v4M4 19h4M13 3l2 4 4 2-4 2-2 4-2-4-4-2 4-2 2-4z"/></svg><span>Remove BG</span></button>
+        <button class="qt-pill" id="qtQrCode"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM18 18h3v3h-3z"/></svg><span>QR Code</span></button>
+        <button class="qt-pill" id="qtMockup3d"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg><span>3D Mockup</span></button>
+        <button class="qt-pill" id="qtStockStickers"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15 9 22 9 16.5 14 18.5 21 12 17 5.5 21 7.5 14 2 9 9 9 12 2"/></svg><span>Stock &amp; Stickers</span></button>
+        <button class="qt-pill pro-only" id="qtMagicWand"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 4V2M15 16v-2M8 9h2M20 9h2M17.8 11.8L19 13M17.8 6.2L19 5M3 21l9-9M12.2 6.2L11 5"/></svg><span>Magic Wand</span></button>
+        <button class="qt-pill pro-only" id="qtLiquify"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12c2-4 5-4 7 0s5 4 7 0 4-4 6 0"/></svg><span>Liquify</span></button>
+      </div>
+      <div class="stage-body-row">
+        <!-- Authentic NUMOTIX PixelForge Left Vertical Toolbar -->
+        <div class="adobe-toolbar" id="adobeToolbar" aria-label="NUMOTIX Tools">
+          <button class="at-btn active" data-atool="select" title="Move Tool (V)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3l14 9-7 1.5L9 21 5 3z"/></svg><span class="at-k">V</span></button>
+          <button class="at-btn" data-atool="marquee-rect" title="Marquee Select (M)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="3 2"><rect x="4" y="4" width="16" height="16"/></svg><span class="at-k">M</span></button>
+          <button class="at-btn" data-atool="lasso" title="Lasso Select (L)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="10" rx="8" ry="6"/><path d="M8 15c-2 2-2 5 1 6"/></svg><span class="at-k">L</span></button>
+          <button class="at-btn" data-atool="wand" title="Magic Wand (W)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 4V2M15 16v-2M8 9h2M20 9h2M3 21l9-9"/></svg><span class="at-k">W</span></button>
+          <div class="at-sep"></div>
+          <button class="at-btn" data-atool="crop" title="Crop Tool (C)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2v14a2 2 0 0 0 2 2h14"/><path d="M18 22V8a2 2 0 0 0-2-2H2"/></svg><span class="at-k">C</span></button>
+          <button class="at-btn" data-atool="eyedropper" title="Eyedropper (I)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 22l5-1 11-11-4-4L3 17l-1 5z"/><path d="M14 6l4 4"/></svg><span class="at-k">I</span></button>
+          <button class="at-btn" data-atool="ruler" title="Ruler Measure"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 7L7 21l-4-4L17 3z"/></svg></button>
+          <div class="at-sep"></div>
+          <button class="at-btn" data-atool="heal" title="Spot Healing Brush (J)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="9" width="18" height="6" rx="3" transform="rotate(-45 12 12)"/></svg><span class="at-k">J</span></button>
+          <button class="at-btn" data-atool="clone" title="Clone Stamp (S)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 20h14M7 16h10l-1-4H8l-1 4zM12 12V7a3 3 0 1 1 0-6"/></svg><span class="at-k">S</span></button>
+          <button class="at-btn" data-atool="brush" title="Brush Tool (B)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 3l3 3-9 9-3-3 9-9z"/><path d="M9 12c-3 0-4 3-4 6 3 0 6-1 6-4"/></svg><span class="at-k">B</span></button>
+          <button class="at-btn" data-atool="eraser" title="Eraser Tool (E)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 21h10M5 17l9-9 5 5-6 6H7l-2-2z"/></svg><span class="at-k">E</span></button>
+          <button class="at-btn" data-atool="bucket" title="Paint Bucket / Gradient (G)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 11l-8-8-8 8 8 8 8-8z"/><path d="M20 14s2 2 2 3.5a2 2 0 0 1-4 0C18 16 20 14 20 14z"/></svg><span class="at-k">G</span></button>
+          <button class="at-btn" data-atool="dodge" title="Dodge / Burn / Sponge (O)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="9" r="5"/><path d="M13 13l7 7"/></svg><span class="at-k">O</span></button>
+          <div class="at-sep"></div>
+          <button class="at-btn" data-atool="pen" title="Pen Tool (P)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/></svg><span class="at-k">P</span></button>
+          <button class="at-btn" data-atool="type-h" title="Type Tool (T)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 7V4h16v3M12 4v16M9 20h6"/></svg><span class="at-k">T</span></button>
+          <button class="at-btn" data-atool="shapes" title="Shape Tools (U)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/></svg><span class="at-k">U</span></button>
+          <div class="at-sep"></div>
+          <button class="at-btn" data-atool="hand" title="Hand / Pan (H)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 11V6a2 2 0 0 0-4 0v4M14 10V4a2 2 0 0 0-4 0v6M10 10V6a2 2 0 0 0-4 0v8a6 6 0 0 0 12 0v-3"/></svg><span class="at-k">H</span></button>
+          <button class="at-btn" data-atool="zoom" title="Zoom Tool (Z)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg><span class="at-k">Z</span></button>
+          <div class="adobe-fgbg" id="adobeFgBg" title="Foreground / Background Colors (Click for Pro Color Studio · Press X to swap)">
+            <div class="adobe-bg-sw" id="adobeBgSwatch"></div>
+            <div class="adobe-fg-sw" id="adobeFgSwatch"></div>
+          </div>
+        </div>
+      <div class="canvas-viewport" id="canvasViewport">
+        <div class="canvas-frame" id="canvasFrame">
+          <canvas id="studioCanvas"></canvas>
+          <div class="split-handle" id="splitHandle"><div class="split-knob">↔</div></div>
+        </div>
+
+        <!-- V0.6 Floating Selection / Crop / Clone Action Bar -->
+        <div class="ps-float-bar" id="psFloatBar">
+          <span id="psFloatHint" style="font-size:11px;font-weight:700;color:#A1A1AA;padding:0 4px">Selection</span>
+          <button class="ctx-btn" id="btnSelCutout">Cutout Inside</button>
+          <button class="ctx-btn" id="btnSelMask">Keep Inside</button>
+          <button class="ctx-btn" id="btnSelFill">Fill Color</button>
+          <button class="ctx-btn" id="btnSelCrop">Crop Canvas</button>
+          <button class="ctx-btn" id="btnClonePick" style="display:none">Pick Source</button>
+          <button class="ctx-btn" id="btnApplyCrop" style="display:none;background:var(--accent);color:#fff">Apply Crop</button>
+          <button class="ctx-btn danger" id="btnSelClear">Clear (Esc)</button>
+        </div>
+
+        <!-- PixelForge-Style Floating Contextual Task Bar -->
+        <div class="context-taskbar" id="contextTaskbar">
+          <button class="ctx-btn" id="ctxCenter" data-i18n="ctxCenter">Center</button>
+          <button class="ctx-btn" id="ctxDup" title="Power Duplicate (Ctrl+J)" data-i18n="ctxDup">Duplicate</button>
+          <button class="ctx-btn" id="ctxFront" data-i18n="ctxFront">Forward</button>
+          <button class="ctx-btn" id="ctxCropMode" style="color:#34D399" title="Interactive Visual Crop (Double-click Photo)">Crop</button>
+          <button class="ctx-btn" id="ctxComposite" style="color:#00D4FF" title="Cutout & Composite Studio">Composite</button>
+          <button class="ctx-btn" id="ctxShadow" data-i18n="ctxShadow">Shadow</button>
+          <button class="ctx-btn" id="ctxLock" data-i18n="ctxLock">Lock</button>
+          <button class="ctx-btn danger" id="ctxDel" data-i18n="ctxDel">Delete</button>
+        </div>
+
+
+        <!-- V2.5 FLOATING NAVIGATION HUD & LIVE MINIMAP -->
+<div class="v25-minimap-pop" id="v25MinimapPop">
+  <div style="display:flex;justify-content:space-between;align-items:center;font-size:10.5px;font-weight:700;color:#00D4FF">
+    <span>Navigator</span>
+    <span id="v25MapDim">1080×1080</span>
+  </div>
+  <canvas id="v25MinimapCanvas" width="156" height="116"></canvas>
+</div>
+<div class="v25-nav-hud v45-hist-hud" id="v45HistHud" aria-label="Undo Redo Navigation">
+  <button class="v25-nav-btn v45-hist-btn" id="v45BtnUndo" title="السابق / Undo (Ctrl+Z)" disabled><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 14L4 9l5-5"/><path d="M20 20v-7a4 4 0 0 0-4-4H4"/></svg><span>السابق</span></button>
+  <span class="v45-hist-count" id="v45HistCount" title="History Step">1/1</span>
+  <button class="v25-nav-btn v45-hist-btn" id="v45BtnRedo" title="التالي / Redo (Ctrl+Y)" disabled><span>التالي</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 14l5-5-5-5"/><path d="M4 20v-7a4 4 0 0 1 4-4h12"/></svg></button>
+</div>
+<div class="v25-nav-hud" id="v25NavHud" aria-label="Canvas Navigation">
+  <button class="v25-nav-btn" id="v25BtnHand" title="Pan Hand Tool (Space + Drag / H)"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 11V6a2 2 0 0 0-4 0"/><path d="M14 10V4a2 2 0 0 0-4 0v6"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.9-5.9-2.3L3.3 17a2 2 0 0 1 2.8-2.8L8 16"/></svg></button>
+  <button class="v25-nav-btn" id="v25BtnZoomOut" title="Zoom Out (-)">−</button>
+  <button class="v25-nav-btn" id="v25BtnZoomPct" title="Reset 100%">100%</button>
+  <button class="v25-nav-btn" id="v25BtnZoomIn" title="Zoom In (+)">+</button>
+  <button class="v25-nav-btn" id="v25BtnFit" title="Fit to Screen (0)">Fit</button>
+  <button class="v25-nav-btn" id="v25BtnMap" title="Toggle Navigator Minimap">Map</button>
+  <button class="v25-nav-btn v40-nav-studios" id="v40BtnHub" title="NUMOTIX Pro Studios Hub (All Tools)">Studios</button>
+</div>
+        <div class="v32-crop-bar" id="v32CropBar">
+  <span style="font-size:11px;font-weight:800;color:#00D4FF;padding:0 4px">CROP</span>
+  <button class="v25-nav-btn" data-crop-ar="free">Free</button>
+  <button class="v25-nav-btn" data-crop-ar="1">1:1</button>
+  <button class="v25-nav-btn" data-crop-ar="0.8">4:5</button>
+  <button class="v25-nav-btn" data-crop-ar="1.777">16:9</button>
+  <button class="v25-nav-btn" data-crop-ar="0.5625">9:16</button>
+  <button class="v25-nav-btn" id="v32CropReset">Reset</button>
+  <button class="pill-btn primary" id="v32CropDone" style="height:26px;padding:0 12px;font-size:11.5px">Done</button>
+</div>
+        <div class="drop-overlay" id="dropOverlay" data-i18n="dropPhoto">Drop image here to add as a layer</div>
+      </div>
+      </div>
+
+      <div class="pages-strip" id="pagesStrip">
+        <span style="font-size:10.5px;font-weight:700;color:var(--text-muted)">ARTBOARDS</span>
+        <div id="pagesChipList" style="display:flex;gap:5px;align-items:center"></div>
+        <button class="page-chip" id="btnAddPage">+ Artboard</button>
+        <button class="page-chip" id="btnDupPage">Dup</button>
+        <button class="page-chip" id="btnDelPage" style="color:var(--danger)">Del</button>
+      </div>
+      <!-- Bottom AI Command Bar -->
+      <div class="ai-bar-wrap">
+        <div class="ai-feedback-line" id="aiFeedbackLine">
+          <span id="aiFeedbackText"></span>
+          <button class="icon-btn" id="btnDismissAiFb" style="width:22px;height:22px" aria-label="Dismiss">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+        <div class="ai-chips" id="aiChips"></div>
+        <div class="ai-input-row">
+          <button class="ai-badge-mode" id="aiModeBadge" title="Configure Gemini BYOK">LOCAL AI</button>
+          <input type="text" class="ai-input" id="aiCommandInput" autocomplete="off" placeholder="Press / or type AI command... e.g. 'black & gold bg and write 50% Off'">
+          <button class="ai-voice-btn" id="btnVoice" title="Voice Command" aria-label="Voice Command">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
+          </button>
+          <button class="ai-send-btn" id="btnAiRun">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3Z"/></svg>
+            <span data-i18n="run">Run</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Mobile Bottom Dock -->
+  <nav class="mobile-dock" id="mobileDock" aria-label="Mobile Tools">
+    <button class="dock-btn" data-tab="canvas">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+      <span data-i18n="tabCanvas">Canvas</span>
+    </button>
+    <button class="dock-btn" data-tab="photo">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
+      <span data-i18n="tabPhoto">Pixel</span>
+    </button>
+    <button class="dock-btn" data-tab="text">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg>
+      <span data-i18n="tabText">Text</span>
+    </button>
+    <button class="dock-btn" data-tab="shapes">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l9 16H3Z"/></svg>
+      <span data-i18n="tabShapes">Vector</span>
+    </button>
+    <button class="dock-btn" data-tab="draw">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/></svg>
+      <span data-i18n="tabDraw">Pen</span>
+    </button>
+    <button class="dock-btn" data-tab="brand">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v10"/><path d="M7 12h10"/></svg>
+      <span data-i18n="tabBrand">Brand</span>
+    </button>
+    <button class="dock-btn" data-tab="layers">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 12 12 17 22 12"/><polyline points="2 17 12 22 22 17"/></svg>
+      <span data-i18n="tabLayers">Layers</span>
+    </button>
+    <button class="dock-btn" data-tab="templates">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+      <span data-i18n="tabTemplates">Presets</span>
+    </button>
+  </nav>
+</div>
+
+<input type="file" id="photoUploadInput" class="hidden-file-input" accept="image/*">
+<input type="file" id="projectUploadInput" class="hidden-file-input" accept=".json,application/json">
+
+<!-- Inline Quick Text Editor -->
+<div class="inline-text-editor" id="inlineTextEditor">
+  <textarea id="inlineTextArea" class="textarea-ctrl" rows="2"></textarea>
+  <div style="display:flex;justify-content:flex-end;gap:6px">
+    <button class="pill-btn primary" id="btnInlineTextDone" style="height:28px;padding:0 12px" data-i18n="done">Done</button>
+  </div>
+</div>
+
+<!-- Export & Project Modal -->
+<div class="modal-backdrop" id="exportModal">
+  <div class="modal-card">
+    <div class="modal-head">
+      <h3 data-i18n="exportTitle">Export & Project</h3>
+      <button class="icon-btn" id="btnCloseExport" aria-label="Close">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="modal-body">
+      <div class="field-row">
+        <span class="field-label" data-i18n="format">File Format</span>
+        <div class="seg-control" id="exportFormatSeg">
+          <button class="seg-btn active" data-fmt="png">PNG</button>
+          <button class="seg-btn" data-fmt="jpeg">JPG</button>
+          <button class="seg-btn" data-fmt="webp">WEBP</button>
+          <button class="seg-btn" data-fmt="svg">SVG</button>
+          <button class="seg-btn" data-fmt="pdf">PDF</button>
+          <button class="seg-btn" data-fmt="webm">VIDEO</button>
+        </div>
+      </div>
+
+      <div class="field-row" id="exportScaleRow">
+        <span class="field-label" data-i18n="resolution">Resolution Scale</span>
+        <div class="seg-control" id="exportScaleSeg">
+          <button class="seg-btn" data-scale="1">1x Native</button>
+          <button class="seg-btn active" data-scale="2">2x Retina HD</button>
+          <button class="seg-btn" data-scale="3">3x Ultra</button>
+        </div>
+      </div>
+
+      <div class="field-row" id="exportQualityRow" style="display:none">
+        <div class="field-inline">
+          <span class="field-label" data-i18n="quality">Quality</span>
+          <span class="field-value" id="exportQualityVal">92%</span>
+        </div>
+        <input type="range" id="exportQualityRange" min="60" max="100" value="92">
+      </div>
+
+      <div class="field-row">
+        <span class="field-label" data-i18n="fileName">File Name</span>
+        <input type="text" id="exportFileName" class="input-ctrl" value="numotix-studio-design">
+      </div>
+
+      <button class="action-btn primary" id="btnDoExport">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        <span data-i18n="downloadNow">Download High-Res File (No Watermark)</span>
+      </button>
+
+      <div style="border-top:1px solid var(--border);padding-top:12px;display:flex;flex-direction:column;gap:8px">
+        <span class="section-label" style="margin:0" data-i18n="projectBackup">Project File (Editable Layers)</span>
+        <div class="grid-2">
+          <button class="action-btn" id="btnSaveProject"><span data-i18n="saveProject">Save .JSON</span></button>
+          <button class="action-btn" id="btnLoadProject"><span data-i18n="loadProject">Open .JSON</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- AI BYOK & Shortcuts Modal -->
+<div class="modal-backdrop" id="aiModal">
+  <div class="modal-card">
+    <div class="modal-head">
+      <h3 data-i18n="aiSettingsTitle">AI Engine & Shortcuts ($0)</h3>
+      <button class="icon-btn" id="btnCloseAiModal" aria-label="Close">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="modal-body">
+      <p style="margin:0;color:var(--text-secondary);font-size:12.5px;line-height:1.55" data-i18n="aiSettingsDesc">
+        Smart Local AI runs 100% offline for $0 (50+ Arabic & English commands, multi-step layouts, Brand Kit, and photo edits). Optionally paste your free Google Gemini API key (BYOK) for advanced creative direction.
+      </p>
+      <div class="field-row">
+        <span class="field-label" data-i18n="geminiKeyLabel">Gemini API Key (Optional)</span>
+        <input type="password" id="geminiKeyInput" class="input-ctrl" placeholder="AIzaSy...">
+      </div>
+      <div class="field-row">
+        <span class="field-label" data-i18n="geminiModelLabel">Model</span>
+        <select id="geminiModelSelect" class="select-ctrl">
+          <option value="gemini-2.5-flash">gemini-2.5-flash (Fast & Free Tier)</option>
+          <option value="gemini-2.0-flash">gemini-2.0-flash</option>
+        </select>
+      </div>
+      <div id="aiTestStatus" style="font-size:12px;font-weight:600;display:none"></div>
+      <button class="action-btn" id="btnTestGeminiKey" data-i18n="testKey">Test API Key Connection</button>
+
+
+      <div style="border-top:1px solid var(--border);padding-top:10px;display:flex;flex-direction:column;gap:8px">
+        <strong style="color:var(--text-primary);font-size:12.5px" data-i18n="aiImgGenTitle">AI Image Generator (BYOK · $0 Host Cost)</strong>
+        <input type="text" id="aiImgPrompt" class="input-ctrl" placeholder="e.g. Luxury perfume bottle on dark obsidian stone, studio lighting">
+        <div class="grid-2" style="gap:6px">
+          <select id="aiImgStyle" class="select-ctrl">
+            <option value="studio product photography, clean minimal background">Studio Product</option>
+            <option value="editorial photography, natural soft lighting, high contrast">Editorial Photo</option>
+            <option value="3d minimal render, obsidian and gold aesthetic">3D Minimal</option>
+            <option value="abstract dark luxury poster background, clean negative space">Poster Backdrop</option>
+          </select>
+          <button class="action-btn primary" id="btnGenAiImage" style="height:34px" data-i18n="aiImgGenBtn">Generate Image</button>
+        </div>
+        <div id="aiImgGenStatus" style="font-size:11.5px;color:var(--text-secondary);display:none"></div>
+      </div>
+
+      <div style="border-top:1px solid var(--border);padding-top:10px;font-size:11.5px;color:var(--text-secondary);line-height:1.7">
+        <strong style="color:var(--text-primary);display:block;margin-bottom:4px" data-i18n="shortcutsTitle">NUMOTIX Studio Shortcuts</strong>
+        <span><b>V</b> Move · <b>T</b> Text · <b>P</b> Bezier Pen · <b>B</b> Brush · <b>J</b> Spot Heal · <b>I</b> Eyedropper · <b>Ctrl+G</b> Group · <b>Ctrl+J</b> Power Dup · <b>Tab</b> Preview · <b>/</b> AI Bar</span>
+      </div>
+    </div>
+    <div class="modal-foot">
+      <button class="pill-btn" id="btnClearGeminiKey" data-i18n="clearKey">Use Local Only</button>
+      <button class="pill-btn primary" id="btnSaveGeminiKey" data-i18n="save">Save</button>
+    </div>
+  </div>
+</div>
+
+
+<input type="file" id="bgPhotoUploadInput" accept="image/*" style="display:none">
+<div class="eyedropper-loupe" id="eyedropperLoupe"><span class="eyedropper-swatch" id="eyedropperSwatch"></span><span id="eyedropperHex">#000000</span></div>
+
+<!-- Pro Color Studio Modal -->
+<div class="modal-backdrop" id="colorStudioModal">
+  <div class="modal-card" style="max-width:390px">
+    <div class="modal-head">
+      <h3 class="modal-title" id="csModalTitle">Pro Color Studio</h3>
+      <button class="icon-btn" id="btnCloseColorStudio" aria-label="Close"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    </div>
+    <div class="modal-body" style="gap:10px">
+      <div class="cs-sv-wrap" id="csSvWrap">
+        <canvas id="csSvCanvas" width="320" height="156"></canvas>
+        <div class="cs-sv-dot" id="csSvDot"></div>
+      </div>
+      <input type="range" id="csHueRange" class="cs-hue-bar" min="0" max="360" value="210">
+      <div class="field-row">
+        <div style="display:flex;justify-content:space-between"><span class="field-label">Alpha / Opacity</span><span id="csAlphaVal" style="font-size:11px;font-weight:700">100%</span></div>
+        <input type="range" id="csAlphaRange" min="0" max="100" value="100">
+      </div>
+      <div class="grid-2" style="gap:8px">
+        <div class="field-row"><span class="field-label">HEX</span><input type="text" id="csHex" class="input-ctrl" value="#0A84FF" maxlength="9"></div>
+        <div class="field-row"><span class="field-label">Eyedropper (I)</span><button class="action-btn" id="btnCsEyedropper" style="height:34px">Pick From Canvas</button></div>
+      </div>
+      <div class="grid-3" style="gap:6px">
+        <div class="field-row"><span class="field-label">R</span><input type="number" id="csR" class="input-ctrl" min="0" max="255" value="10"></div>
+        <div class="field-row"><span class="field-label">G</span><input type="number" id="csG" class="input-ctrl" min="0" max="255" value="132"></div>
+        <div class="field-row"><span class="field-label">B</span><input type="number" id="csB" class="input-ctrl" min="0" max="255" value="255"></div>
+      </div>
+      <div class="grid-3" style="gap:6px">
+        <div class="field-row"><span class="field-label">H°</span><input type="number" id="csH" class="input-ctrl" min="0" max="360" value="210"></div>
+        <div class="field-row"><span class="field-label">S%</span><input type="number" id="csS" class="input-ctrl" min="0" max="100" value="100"></div>
+        <div class="field-row"><span class="field-label">L%</span><input type="number" id="csL" class="input-ctrl" min="0" max="100" value="52"></div>
+      </div>
+      <div class="field-row">
+        <span class="field-label">Shades &amp; Tints (10-Step Light → Dark)</span>
+        <div class="shades-ramp" id="csShadesRamp"></div>
+      </div>
+      <div class="field-row">
+        <span class="field-label">Auto Harmonies (Complementary · Analogous · Triadic)</span>
+        <div class="cs-harmony-row" id="csHarmonies"></div>
+      </div>
+    </div>
+    <div class="modal-foot">
+      <div style="display:flex;align-items:center;gap:8px;margin-inline-end:auto">
+        <div id="csPreviewBox" style="width:28px;height:28px;border-radius:7px;border:1px solid var(--border-strong)"></div>
+        <span id="csPreviewText" style="font-size:11px;font-family:ui-monospace,monospace;color:var(--text-secondary)">#0A84FF</span>
+      </div>
+      <button class="pill-btn primary" id="btnApplyColorStudio">Apply Color</button>
+    </div>
+  </div>
+</div>
+
+
+<input type="file" id="fontUploadInput" accept=".ttf,.otf,.woff,.woff2" multiple style="display:none">
+
+<!-- Multi-Project Manager Modal -->
+<div class="modal-backdrop" id="projectsModal">
+  <div class="modal-card" style="max-width:460px">
+    <div class="modal-head">
+      <h3 class="modal-title" id="projectsModalTitle">My Projects (Saved Locally)</h3>
+      <button class="icon-btn" id="btnCloseProjects" aria-label="Close"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    </div>
+    <div class="modal-body" style="gap:10px">
+      <div style="display:flex;gap:8px">
+        <input type="text" id="inpNewProjectName" class="input-ctrl" placeholder="Project name..." value="NUMOTIX Design">
+        <button class="pill-btn primary" id="btnSaveNamedProject" style="white-space:nowrap">Save Current</button>
+      </div>
+      <div class="project-grid" id="projectsGrid"></div>
+    </div>
+  </div>
+</div>
+
+
+<!-- QR Code Studio Modal -->
+<div class="modal-backdrop" id="qrStudioModal">
+  <div class="modal-card" style="max-width:380px">
+    <div class="modal-head">
+      <h3 class="modal-title">QR Code Studio</h3>
+      <button class="icon-btn" id="btnCloseQrModal" aria-label="Close"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    </div>
+    <div class="modal-body" style="gap:10px">
+      <div class="seg-control" id="qrTypeSeg">
+        <button class="seg-btn active" data-qr-pre="https://">URL</button>
+        <button class="seg-btn" data-qr-pre="https://wa.me/20">WhatsApp</button>
+        <button class="seg-btn" data-qr-pre="tel:+20">Phone</button>
+        <button class="seg-btn" data-qr-pre="WIFI:T:WPA;S:MyWiFi;P:12345678;;">Wi-Fi</button>
+      </div>
+      <div class="field-row">
+        <span class="field-label">QR Content / Link</span>
+        <input type="text" id="qrModalInput" class="input-ctrl" value="https://numotix.com" placeholder="https://...">
+      </div>
+      <div class="grid-2" style="gap:8px">
+        <div class="field-inline"><span class="field-label">Code Color</span><input type="color" id="qrModalFg" value="#0A0A0C"></div>
+        <div class="field-inline"><span class="field-label">BG Color</span><input type="color" id="qrModalBg" value="#FFFFFF"></div>
+      </div>
+      <div class="field-inline">
+        <span class="field-label">Error Correction</span>
+        <div class="seg-control" id="qrEccSeg" style="width:140px">
+          <button class="seg-btn active" data-ecc="M">M (15%)</button>
+          <button class="seg-btn" data-ecc="H">H (30%)</button>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:8px;padding:10px;background:var(--bg-elevated);border-radius:12px">
+        <canvas id="qrPreviewCanvas" width="180" height="180" style="border-radius:10px"></canvas>
+        <span class="qr-verified-badge" id="qrVerifiedBadge">ISO/IEC 18004 · 100% Scannable</span>
+      </div>
+    </div>
+    <div class="modal-foot" style="display:flex;gap:8px">
+      <button class="pill-btn" id="btnQrDownloadPng">Download PNG</button>
+      <button class="pill-btn primary" id="btnQrModalAdd">Add QR to Canvas</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- V0.6 Clean 6-Group PixelForge Tools Modal -->
+<div class="modal-backdrop" id="psToolsModal">
+  <div class="modal-card" style="max-width:520px;max-height:85vh;display:flex;flex-direction:column">
+    <div class="modal-head">
+      <h3 class="modal-title" id="psToolsTitle">NUMOTIX Pro Tools (6 Groups)</h3>
+      <button class="icon-btn" id="btnClosePsTools" aria-label="Close"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    </div>
+    <div class="modal-body" style="overflow-y:auto;gap:6px;padding-bottom:14px">
+      <div class="ps-group-title">1. Selection — التحديد</div>
+      <div class="ps-tool-grid">
+        <button class="ps-tool-btn" data-pstool="select"><span>Move Tool</span><span class="ps-kbd">V</span></button>
+        <button class="ps-tool-btn" data-pstool="marquee-rect"><span>Rect Marquee</span><span class="ps-kbd">M</span></button>
+        <button class="ps-tool-btn" data-pstool="marquee-ellipse"><span>Ellipse Marquee</span><span class="ps-kbd">M</span></button>
+        <button class="ps-tool-btn" data-pstool="lasso"><span>Lasso Select</span><span class="ps-kbd">L</span></button>
+        <button class="ps-tool-btn" data-pstool="poly-lasso"><span>Polygonal Lasso</span><span class="ps-kbd">L</span></button>
+        <button class="ps-tool-btn" data-pstool="wand"><span>Magic Wand</span><span class="ps-kbd">W</span></button>
+      </div>
+
+      <div class="ps-group-title">2. Crop &amp; Measure — القص والقياس</div>
+      <div class="ps-tool-grid">
+        <button class="ps-tool-btn" data-pstool="crop"><span>Crop Tool</span><span class="ps-kbd">C</span></button>
+        <button class="ps-tool-btn" data-pstool="eyedropper"><span>Eyedropper</span><span class="ps-kbd">I</span></button>
+        <button class="ps-tool-btn" data-pstool="ruler"><span>Ruler Measure</span><span class="ps-kbd">I</span></button>
+      </div>
+
+      <div class="ps-group-title">3. Retouching — إصلاح وتنظيف الصورة</div>
+      <div class="ps-tool-grid">
+        <button class="ps-tool-btn" data-pstool="heal"><span>Spot Healing</span><span class="ps-kbd">J</span></button>
+        <button class="ps-tool-btn" data-pstool="redeye"><span>Red Eye Fix</span><span class="ps-kbd">J</span></button>
+        <button class="ps-tool-btn" data-pstool="clone"><span>Clone Stamp</span><span class="ps-kbd">S</span></button>
+        <button class="ps-tool-btn" data-pstool="history-brush"><span>History Brush</span><span class="ps-kbd">Y</span></button>
+        <button class="ps-tool-btn" data-pstool="dodge"><span>Dodge (Lighten)</span><span class="ps-kbd">O</span></button>
+        <button class="ps-tool-btn" data-pstool="burn"><span>Burn (Darken)</span><span class="ps-kbd">O</span></button>
+        <button class="ps-tool-btn" data-pstool="sponge"><span>Sponge (Saturate)</span><span class="ps-kbd">O</span></button>
+        <button class="ps-tool-btn" data-pstool="smudge"><span>Smudge Tool</span><span class="ps-kbd">R</span></button>
+        <button class="ps-tool-btn" data-pstool="blur"><span>Blur Brush</span><span class="ps-kbd">R</span></button>
+        <button class="ps-tool-btn" data-pstool="sharpen"><span>Sharpen Brush</span><span class="ps-kbd">R</span></button>
+        <button class="ps-tool-btn" data-pstool="liquify"><span>Liquify Warp</span><span class="ps-kbd">Q</span></button>
+      </div>
+
+      <div class="ps-group-title">NUMOTIX Filter Gallery — معرض الفلاتر</div>
+      <div class="ps-tool-grid">
+        <button class="ps-tool-btn" data-psfilter="gaussian"><span>Gaussian Blur</span><span class="ps-kbd">FX</span></button>
+        <button class="ps-tool-btn" data-psfilter="motion"><span>Motion Blur</span><span class="ps-kbd">FX</span></button>
+        <button class="ps-tool-btn" data-psfilter="duotone"><span>Duotone Gold</span><span class="ps-kbd">FX</span></button>
+        <button class="ps-tool-btn" data-psfilter="glitch"><span>Glitch RGB</span><span class="ps-kbd">FX</span></button>
+        <button class="ps-tool-btn" data-psfilter="pixelate"><span>Pixelate</span><span class="ps-kbd">FX</span></button>
+        <button class="ps-tool-btn" data-psfilter="emboss"><span>Emboss 3D</span><span class="ps-kbd">FX</span></button>
+      </div>
+
+      <div class="ps-group-title">4. Painting — الرسم والتلوين</div>
+      <div class="ps-tool-grid">
+        <button class="ps-tool-btn" data-pstool="brush"><span>Brush Tool</span><span class="ps-kbd">B</span></button>
+        <button class="ps-tool-btn" data-pstool="eraser"><span>Eraser Tool</span><span class="ps-kbd">E</span></button>
+        <button class="ps-tool-btn" data-pstool="bucket"><span>Paint Bucket</span><span class="ps-kbd">G</span></button>
+        <button class="ps-tool-btn" data-pstool="gradient"><span>Gradient Drag</span><span class="ps-kbd">G</span></button>
+      </div>
+
+      <div class="ps-group-title">5. Vector &amp; Type — المسارات والأشكال والكتابة</div>
+      <div class="ps-tool-grid">
+        <button class="ps-tool-btn" data-pstool="pen"><span>Pen Tool</span><span class="ps-kbd">P</span></button>
+        <button class="ps-tool-btn" data-pstool="shapes"><span>Shape Tools</span><span class="ps-kbd">U</span></button>
+        <button class="ps-tool-btn" data-pstool="type-h"><span>Horizontal Type</span><span class="ps-kbd">T</span></button>
+        <button class="ps-tool-btn" data-pstool="type-v"><span>Vertical Type</span><span class="ps-kbd">T</span></button>
+      </div>
+
+      <div class="ps-group-title">6. Navigation — التنقل</div>
+      <div class="ps-tool-grid">
+        <button class="ps-tool-btn" data-pstool="hand"><span>Hand / Pan</span><span class="ps-kbd">H</span></button>
+        <button class="ps-tool-btn" data-pstool="rotate-view"><span>Rotate View</span><span class="ps-kbd">R</span></button>
+        <button class="ps-tool-btn" data-pstool="zoom"><span>Zoom Tool</span><span class="ps-kbd">Z</span></button>
+        <button class="ps-tool-btn" data-pstool="fit"><span>Fit Screen</span><span class="ps-kbd">Ctrl+0</span></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- V0.7 PixelForge New Document Dialog -->
+<div class="modal-backdrop" id="newDocModal">
+  <div class="modal-card" style="max-width:740px">
+    <div class="modal-head">
+      <h3 class="modal-title">New Document — ملف جديد</h3>
+      <button class="icon-btn" id="btnCloseNewDoc" aria-label="Close"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    </div>
+    <div class="modal-body" style="gap:10px">
+      <div class="seg-control" id="newDocCatSeg" style="flex-wrap:wrap">
+        <button class="seg-btn active" data-ndcat="photo">Photo</button>
+        <button class="seg-btn" data-ndcat="print">Print</button>
+        <button class="seg-btn" data-ndcat="web">Web</button>
+        <button class="seg-btn" data-ndcat="mobile">Mobile</button>
+        <button class="seg-btn" data-ndcat="film">Film &amp; Video</button>
+      </div>
+      <div class="newdoc-layout">
+        <div class="newdoc-presets" id="newDocPresetsGrid"></div>
+        <div class="context-card" style="margin:0;gap:8px">
+          <div class="field-row"><span class="field-label">Document Name</span><input type="text" id="ndName" class="input-ctrl" value="Untitled-1"></div>
+          <div class="grid-2">
+            <div class="field-row"><span class="field-label">Width</span><input type="number" id="ndW" class="input-ctrl" value="1080" step="any"></div>
+            <div class="field-row"><span class="field-label">Height</span><input type="number" id="ndH" class="input-ctrl" value="1080" step="any"></div>
+          </div>
+          <div class="grid-2">
+            <div class="field-row"><span class="field-label">Units</span><select id="ndUnit" class="select-ctrl"><option value="px">Pixels</option><option value="cm">Centimeters</option><option value="mm">Millimeters</option><option value="in">Inches</option></select></div>
+            <div class="field-row"><span class="field-label">Resolution</span><select id="ndDpi" class="select-ctrl"><option value="72">72 ppi</option><option value="150">150 ppi</option><option value="300">300 ppi</option></select></div>
+          </div>
+          <div class="grid-2">
+            <div class="field-row"><span class="field-label">Color Mode</span><select id="ndColorMode" class="select-ctrl"><option value="rgb">RGB Color (8-bit)</option><option value="cmyk">CMYK Print Proof</option></select></div>
+            <div class="field-row"><span class="field-label">Background</span><select id="ndBg" class="select-ctrl"><option value="#0A0A0C">Obsidian Dark</option><option value="#FFFFFF">White</option><option value="#000000">Black</option><option value="transparent">Transparent</option></select></div>
+          </div>
+          <button class="mini-btn" id="btnNdFlip">Flip Portrait / Landscape ⇄</button>
+        </div>
+      </div>
+    </div>
+    <div class="modal-foot">
+      <button class="pill-btn primary" id="btnNdCreate">Create Document</button>
+    </div>
+  </div>
+</div>
+
+<!-- V0.7 Smart Remove BG Studio Modal -->
+<div class="modal-backdrop" id="removeBgModal">
+  <div class="modal-card" style="max-width:460px">
+    <div class="modal-head">
+      <h3 class="modal-title">Smart Remove BG Studio — إزالة الخلفية</h3>
+      <button class="icon-btn" id="btnCloseRemoveBg" aria-label="Close"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    </div>
+    <div class="modal-body" style="gap:10px">
+      <div class="checker-bg" style="display:flex;justify-content:center;align-items:center;padding:10px;border-radius:12px;min-height:210px">
+        <canvas id="rmbgPreviewCanvas" width="320" height="210" style="max-width:100%;border-radius:8px"></canvas>
+      </div>
+      <div id="rmbgStatus" style="font-size:11.5px;color:var(--accent);text-align:center;display:none"></div>
+      <div class="grid-2">
+        <button class="action-btn primary" id="btnRmbgRunAi">AI Neural Cutout (Best)</button>
+        <button class="action-btn" id="btnRmbgRestore">Restore Original</button>
+      </div>
+      <div class="context-card" style="margin:0">
+        <div class="field-row">
+          <div class="field-inline"><span class="field-label">Smart Edge Tolerance</span><span class="field-value" id="rmbgTolVal">38</span></div>
+          <input type="range" id="rmbgTolRange" min="8" max="110" value="38">
+        </div>
+        <div class="field-row">
+          <div class="field-inline"><span class="field-label">Smooth Edge Feather</span><span class="field-value" id="rmbgFeathVal">18</span></div>
+          <input type="range" id="rmbgFeathRange" min="0" max="60" value="18">
+        </div>
+        <div class="field-inline">
+          <span class="field-label">Replace Backdrop</span>
+          <div style="display:flex;gap:5px">
+            <button class="mini-btn" data-rmbg-fill="transparent">None</button>
+            <button class="mini-btn" data-rmbg-fill="#FFFFFF">White</button>
+            <button class="mini-btn" data-rmbg-fill="#101114">Dark</button>
+            <button class="mini-btn" data-rmbg-fill="gold">Gold</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="modal-foot">
+      <button class="pill-btn primary" id="btnRmbgApply">Apply Cutout to Canvas</button>
+    </div>
+  </div>
+</div>
+
+<!-- V0.7 Layer Styles (fx), Layer Mask & Transform Modal -->
+<div class="modal-backdrop" id="layerFxModal">
+  <div class="modal-card" style="max-width:440px">
+    <div class="modal-head">
+      <h3 class="modal-title">Layer Styles (fx), Mask &amp; Transform</h3>
+      <button class="icon-btn" id="btnCloseLayerFx" aria-label="Close"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    </div>
+    <div class="modal-body" style="gap:10px;max-height:70vh;overflow-y:auto">
+      <div class="context-card" style="margin:0">
+        <div class="section-label" style="margin:0">Transform (Flip &amp; Skew)</div>
+        <div class="grid-2">
+          <button class="mini-btn" id="btnFxFlipH">Flip Horizontal ⇄</button>
+          <button class="mini-btn" id="btnFxFlipV">Flip Vertical ⇅</button>
+        </div>
+        <div class="grid-2">
+          <div class="field-row"><span class="field-label">Skew X (<span id="fxSkewXVal">0</span>°)</span><input type="range" id="fxSkewX" min="-45" max="45" value="0"></div>
+          <div class="field-row"><span class="field-label">Skew Y (<span id="fxSkewYVal">0</span>°)</span><input type="range" id="fxSkewY" min="-45" max="45" value="0"></div>
+        </div>
+      </div>
+      <div class="context-card" style="margin:0">
+        <div class="section-label" style="margin:0">Non-Destructive Layer Mask</div>
+        <div class="grid-3" id="fxMaskGrid">
+          <button class="mini-btn" data-lmask="none">None</button>
+          <button class="mini-btn" data-lmask="circle">Circle</button>
+          <button class="mini-btn" data-lmask="rounded">Rounded</button>
+          <button class="mini-btn" data-lmask="arch">Arch</button>
+          <button class="mini-btn" data-lmask="star">Star</button>
+          <button class="mini-btn" data-lmask="heart">Heart</button>
+        </div>
+      </div>
+      <div class="context-card" style="margin:0">
+        <div class="section-label" style="margin:0">Layer Styles (fx)</div>
+        <div class="field-inline"><span class="field-label">Drop Shadow Blur</span><input type="range" id="fxShadowBlur" min="0" max="60" value="0" style="width:130px"><input type="color" id="fxShadowColor" value="#000000"></div>
+        <div class="field-inline"><span class="field-label">Outer Glow Size</span><input type="range" id="fxGlowSize" min="0" max="60" value="0" style="width:130px"><input type="color" id="fxGlowColor" value="#0A84FF"></div>
+        <div class="field-inline"><span class="field-label">Outline Stroke</span><input type="range" id="fxStrokeW" min="0" max="20" value="0" style="width:130px"><input type="color" id="fxStrokeColor" value="#FFFFFF"></div>
+      </div>
+    </div>
+    <div class="modal-foot">
+      <button class="pill-btn primary" id="btnFxDone">Done</button>
+    </div>
+  </div>
+</div>
+
+<!-- V0.7 History Panel Modal -->
+<div class="modal-backdrop" id="historyModal">
+  <div class="modal-card" style="max-width:380px">
+    <div class="modal-head">
+      <h3 class="modal-title">History Panel — سجل الخطوات</h3>
+      <button class="icon-btn" id="btnCloseHistory" aria-label="Close"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    </div>
+    <div class="modal-body" id="historyListBody" style="max-height:360px;overflow-y:auto;gap:6px"></div>
+  </div>
+</div>
+
+
+
+<!-- V0.9 PixelForge Levels (Ctrl+L) & Live RGB Histogram Modal -->
+<div class="modal-backdrop" id="levelsModal">
+  <div class="modal-card" style="max-width:440px">
+    <div class="modal-head">
+      <h3 class="modal-title">Levels (Ctrl+L) — مستويات الإضاءة والهستوجرام</h3>
+      <button class="icon-btn" id="btnCloseLevels" aria-label="Close"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    </div>
+    <div class="modal-body" style="gap:10px">
+      <div style="background:#0B0B0E;border:1px solid var(--border);border-radius:10px;padding:8px">
+        <canvas id="levelsHistCanvas" width="380" height="120" style="width:100%;height:120px;display:block"></canvas>
+      </div>
+      <div class="field-row">
+        <div class="field-inline"><span class="field-label">Shadows (Black Point)</span><span class="field-value" id="lvlBlackVal">0</span></div>
+        <input type="range" id="lvlBlack" min="0" max="200" value="0">
+      </div>
+      <div class="field-row">
+        <div class="field-inline"><span class="field-label">Midtones (Gamma)</span><span class="field-value" id="lvlGammaVal">1.00</span></div>
+        <input type="range" id="lvlGamma" min="25" max="250" value="100">
+      </div>
+      <div class="field-row">
+        <div class="field-inline"><span class="field-label">Highlights (White Point)</span><span class="field-value" id="lvlWhiteVal">255</span></div>
+        <input type="range" id="lvlWhite" min="55" max="255" value="255">
+      </div>
+    </div>
+    <div class="modal-foot" style="display:flex;gap:8px">
+      <button class="pill-btn" id="btnLevelsAuto">Auto Levels</button>
+      <button class="pill-btn primary" id="btnLevelsApply">Apply Levels</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- V1.0 Color Balance (Ctrl+B) Grading Modal -->
+<div class="modal-backdrop" id="colorBalModal">
+  <div class="modal-card" style="max-width:420px">
+    <div class="modal-head">
+      <h3 class="modal-title">Color Balance (Ctrl+B) — توازن الألوان</h3>
+      <button class="icon-btn" id="btnCloseColorBal" aria-label="Close"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    </div>
+    <div class="modal-body" style="gap:10px">
+      <div class="field-row">
+        <div class="field-inline"><span class="field-label">Cyan ↔ Red</span><span class="field-value" id="cbCrVal">0</span></div>
+        <input type="range" id="cbCr" min="-100" max="100" value="0">
+      </div>
+      <div class="field-row">
+        <div class="field-inline"><span class="field-label">Magenta ↔ Green</span><span class="field-value" id="cbMgVal">0</span></div>
+        <input type="range" id="cbMg" min="-100" max="100" value="0">
+      </div>
+      <div class="field-row">
+        <div class="field-inline"><span class="field-label">Yellow ↔ Blue</span><span class="field-value" id="cbYbVal">0</span></div>
+        <input type="range" id="cbYb" min="-100" max="100" value="0">
+      </div>
+    </div>
+    <div class="modal-foot" style="display:flex;gap:8px">
+      <button class="pill-btn" id="btnCbReset">Reset</button>
+      <button class="pill-btn primary" id="btnCbApply">Apply Grading</button>
+    </div>
+  </div>
+</div>
+
+<!-- V1.0 Tiled Watermark Stamp Modal -->
+<div class="modal-backdrop" id="watermarkModal">
+  <div class="modal-card" style="max-width:380px">
+    <div class="modal-head">
+      <h3 class="modal-title">Tiled Watermark — علامة مائية</h3>
+      <button class="icon-btn" id="btnCloseWatermark" aria-label="Close"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    </div>
+    <div class="modal-body" style="gap:10px">
+      <div class="field-row"><span class="field-label">Watermark Text</span><input type="text" id="wmTextInput" class="input-ctrl" value="© NUMOTIX STUDIO"></div>
+      <div class="field-row"><div class="field-inline"><span class="field-label">Opacity</span><span class="field-value" id="wmOpVal">18%</span></div><input type="range" id="wmOpRange" min="5" max="60" value="18"></div>
+    </div>
+    <div class="modal-foot">
+      <button class="pill-btn primary" id="btnWmApply">Apply Watermark Layer</button>
+    </div>
+  </div>
+</div>
+
+<!-- V1.0 Keyboard Shortcuts Guide Modal -->
+<div class="modal-backdrop" id="shortcutsModal">
+  <div class="modal-card" style="max-width:480px">
+    <div class="modal-head">
+      <h3 class="modal-title">NUMOTIX Studio — Keyboard Shortcuts</h3>
+      <button class="icon-btn" id="btnCloseShortcuts" aria-label="Close"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    </div>
+    <div class="modal-body" style="max-height:65vh;overflow-y:auto;gap:6px">
+      <div class="ps-tool-grid">
+        <div class="ps-tool-btn"><span>Move Tool</span><span class="ps-kbd">V</span></div>
+        <div class="ps-tool-btn"><span>Marquee Select</span><span class="ps-kbd">M</span></div>
+        <div class="ps-tool-btn"><span>Lasso Select</span><span class="ps-kbd">L</span></div>
+        <div class="ps-tool-btn"><span>Magic Wand</span><span class="ps-kbd">W</span></div>
+        <div class="ps-tool-btn"><span>Crop Canvas</span><span class="ps-kbd">C</span></div>
+        <div class="ps-tool-btn"><span>Eyedropper</span><span class="ps-kbd">I</span></div>
+        <div class="ps-tool-btn"><span>Spot Heal</span><span class="ps-kbd">J</span></div>
+        <div class="ps-tool-btn"><span>Clone Stamp</span><span class="ps-kbd">S</span></div>
+        <div class="ps-tool-btn"><span>Brush / Eraser</span><span class="ps-kbd">B / E</span></div>
+        <div class="ps-tool-btn"><span>Bucket / Gradient</span><span class="ps-kbd">G</span></div>
+        <div class="ps-tool-btn"><span>Dodge / Burn</span><span class="ps-kbd">O</span></div>
+        <div class="ps-tool-btn"><span>Pen / Shapes / Type</span><span class="ps-kbd">P / U / T</span></div>
+        <div class="ps-tool-btn"><span>Swap / Reset Colors</span><span class="ps-kbd">X / D</span></div>
+        <div class="ps-tool-btn"><span>Levels Histogram</span><span class="ps-kbd">Ctrl+L</span></div>
+        <div class="ps-tool-btn"><span>Color Balance</span><span class="ps-kbd">Ctrl+B</span></div>
+        <div class="ps-tool-btn"><span>New / Group / Dup</span><span class="ps-kbd">Ctrl+N/G/J</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 3D Mockups Studio Modal -->
+<div class="modal-backdrop" id="mockupModal">
+  <div class="modal-card" style="max-width:480px">
+    <div class="modal-head">
+      <h3 class="modal-title">3D Studio Mockups</h3>
+      <button class="icon-btn" id="btnCloseMockup" aria-label="Close"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    </div>
+    <div class="modal-body" style="gap:10px">
+      <div class="seg-control" id="mockupTypeSeg">
+        <button class="seg-btn active" data-mk="phone">iPhone 16 Pro</button>
+        <button class="seg-btn" data-mk="laptop">MacBook Pro</button>
+        <button class="seg-btn" data-mk="mug">Ceramic Mug</button>
+        <button class="seg-btn" data-mk="tshirt">T-Shirt</button>
+      </div>
+      <div class="mockup-canvas-wrap">
+        <canvas id="mockupCanvas" width="960" height="720"></canvas>
+      </div>
+    </div>
+    <div class="modal-foot">
+      <button class="pill-btn primary" id="btnDownloadMockup">Download Mockup PNG</button>
+    </div>
+  </div>
+</div>
+
+<!-- Stock Backdrops & Pro Stickers Modal -->
+<div class="modal-backdrop" id="stockModal">
+  <div class="modal-card" style="max-width:460px">
+    <div class="modal-head">
+      <h3 class="modal-title">Stock Backdrops &amp; Stickers</h3>
+      <button class="icon-btn" id="btnCloseStock" aria-label="Close"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    </div>
+    <div class="modal-body" style="gap:10px">
+      <div class="seg-control" id="stockTabSeg">
+        <button class="seg-btn active" data-st="stickers">Pro Stickers &amp; Badges</button>
+        <button class="seg-btn" data-st="backdrops">HD Studio Backdrops</button>
+      </div>
+      <div class="sticker-grid" id="stockGrid"></div>
+    </div>
+  </div>
+</div>
+
+<div class="toast-stack" id="toastStack"></div>
+
+
+<!-- V2.0 PRO MODALS: COMMAND PALETTE, DUOTONE, TRANSFORM, PATTERN -->
+<div class="modal-backdrop" id="cmdPaletteModal">
+  <div class="modal-card cmd-palette-box">
+    <div class="modal-header">
+      <span class="modal-title" id="cmdPaletteTitle">NUMOTIX Command Palette</span>
+      <button class="icon-btn" id="btnCloseCmdPalette" aria-label="Close">×</button>
+    </div>
+    <input type="text" class="cmd-search-input" id="cmdSearchInput" placeholder="Search tools, filters, effects... / ابحث عن أي أداة أو فلتر">
+    <div class="cmd-list" id="cmdList"></div>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="duotoneModal">
+  <div class="modal-card" style="width:min(480px,94vw)">
+    <div class="modal-header">
+      <span class="modal-title">Duotone & Gradient Map Studio</span>
+      <button class="icon-btn" id="btnCloseDuotone" aria-label="Close">×</button>
+    </div>
+    <div class="duotone-preset-grid" id="duotonePresets"></div>
+    <div class="grid-2" style="gap:8px;margin-bottom:10px">
+      <label class="field-label" style="display:flex;flex-direction:column;gap:4px">
+        <span>Shadows</span>
+        <input type="color" id="duoShadowColor" value="#081226" style="width:100%;height:34px;border-radius:8px;border:1px solid var(--border);background:none">
+      </label>
+      <label class="field-label" style="display:flex;flex-direction:column;gap:4px">
+        <span>Highlights</span>
+        <input type="color" id="duoHighColor" value="#00D4FF" style="width:100%;height:34px;border-radius:8px;border:1px solid var(--border);background:none">
+      </label>
+    </div>
+    <div style="margin-bottom:12px">
+      <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:4px">
+        <span>Intensity</span><b id="duoIntensityLbl">100%</b>
+      </div>
+      <input type="range" id="duoIntensityRange" min="10" max="100" value="100" style="width:100%">
+    </div>
+    <div class="grid-2" style="gap:8px">
+      <button class="mini-btn" id="btnCancelDuotone">Cancel</button>
+      <button class="pill-btn primary" id="btnApplyDuotone" style="justify-content:center">Apply Duotone</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="transformModal">
+  <div class="modal-card" style="width:min(460px,94vw)">
+    <div class="modal-header">
+      <span class="modal-title">Free Transform & Perspective</span>
+      <button class="icon-btn" id="btnCloseTransform" aria-label="Close">×</button>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:12px">
+      <div><div style="display:flex;justify-content:space-between;font-size:12px"><span>Rotation</span><b id="trRotLbl">0°</b></div><input type="range" id="trRotRange" min="-180" max="180" value="0" style="width:100%"></div>
+      <div><div style="display:flex;justify-content:space-between;font-size:12px"><span>Skew X (Perspective)</span><b id="trSkewXLbl">0°</b></div><input type="range" id="trSkewXRange" min="-45" max="45" value="0" style="width:100%"></div>
+      <div><div style="display:flex;justify-content:space-between;font-size:12px"><span>Skew Y (Isometric)</span><b id="trSkewYLbl">0°</b></div><input type="range" id="trSkewYRange" min="-45" max="45" value="0" style="width:100%"></div>
+      <div><div style="display:flex;justify-content:space-between;font-size:12px"><span>Opacity</span><b id="trOpLbl">100%</b></div><input type="range" id="trOpRange" min="5" max="100" value="100" style="width:100%"></div>
+    </div>
+    <div class="grid-3" style="gap:6px;margin-bottom:10px">
+      <button class="mini-btn" id="btnTrFlipH">Flip H</button>
+      <button class="mini-btn" id="btnTrFlipV">Flip V</button>
+      <button class="mini-btn" id="btnTrCenter">Center</button>
+    </div>
+    <div class="grid-2" style="gap:8px">
+      <button class="mini-btn" id="btnTrReset">Reset</button>
+      <button class="pill-btn primary" id="btnTrDone" style="justify-content:center">Done</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="patternModal">
+  <div class="modal-card" style="width:min(480px,94vw)">
+    <div class="modal-header">
+      <span class="modal-title">Seamless Pattern & Texture Studio</span>
+      <button class="icon-btn" id="btnClosePattern" aria-label="Close">×</button>
+    </div>
+    <div class="pattern-grid" id="patternTypeGrid">
+      <button class="pattern-chip active" data-pat="grid">Swiss Grid</button>
+      <button class="pattern-chip" data-pat="dots">Polka Dots</button>
+      <button class="pattern-chip" data-pat="stripes">Diagonals</button>
+      <button class="pattern-chip" data-pat="hex">Hex Mesh</button>
+      <button class="pattern-chip" data-pat="iso">Iso Cubes</button>
+      <button class="pattern-chip" data-pat="halftone">Halftone</button>
+      <button class="pattern-chip" data-pat="grain">Film Grain</button>
+      <button class="pattern-chip" data-pat="blueprint">Blueprint</button>
+    </div>
+    <div class="grid-2" style="gap:8px;margin-bottom:10px">
+      <label class="field-label" style="display:flex;flex-direction:column;gap:4px">
+        <span>Pattern Ink</span>
+        <input type="color" id="patFgColor" value="#00D4FF" style="width:100%;height:34px;border-radius:8px;border:1px solid var(--border);background:none">
+      </label>
+      <label class="field-label" style="display:flex;flex-direction:column;gap:4px">
+        <span>Backdrop</span>
+        <input type="color" id="patBgColor" value="#0A0C12" style="width:100%;height:34px;border-radius:8px;border:1px solid var(--border);background:none">
+      </label>
+    </div>
+    <div style="margin-bottom:12px">
+      <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:4px">
+        <span>Tile Scale</span><b id="patScaleLbl">48px</b>
+      </div>
+      <input type="range" id="patScaleRange" min="16" max="140" value="48" style="width:100%">
+    </div>
+    <div class="grid-2" style="gap:8px">
+      <button class="mini-btn" id="btnPatAsLayer">Add as Layer</button>
+      <button class="pill-btn primary" id="btnPatAsBg" style="justify-content:center">Apply Background</button>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+<!-- V3.0 CUTOUT, CROP & COMPOSITING STUDIO MODAL -->
+<input type="file" id="compositeBgInput" accept="image/*" style="display:none">
+<div class="modal-backdrop" id="compositeModal">
+  <div class="modal-card" style="width:min(520px,94vw);max-height:85vh;overflow-y:auto">
+    <div class="modal-header">
+      <span class="modal-title" id="compModalTitle">Cutout, Crop & Compositing Studio</span>
+      <button class="icon-btn" id="btnCloseComposite" aria-label="Close">×</button>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:12px">
+      <!-- Independent 4-Edge Crop Sliders -->
+      <div style="background:var(--bg-app);border:1px solid var(--border);border-radius:12px;padding:10px">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+          <span style="font-size:12px;font-weight:800;color:#00D4FF">Independent 4-Edge Crop (Top / Bottom / Left / Right)</span>
+          <button class="mini-btn" id="btnCompResetCrop">Reset Crop</button>
+        </div>
+        <div class="grid-2" style="gap:8px">
+          <div><div style="display:flex;justify-content:space-between;font-size:11px"><span>Top Crop</span><b id="compCropTLbl">0%</b></div><input type="range" id="compCropT" min="0" max="75" value="0" style="width:100%"></div>
+          <div><div style="display:flex;justify-content:space-between;font-size:11px"><span>Bottom Crop</span><b id="compCropBLbl">0%</b></div><input type="range" id="compCropB" min="0" max="75" value="0" style="width:100%"></div>
+          <div><div style="display:flex;justify-content:space-between;font-size:11px"><span>Left Crop</span><b id="compCropLLbl">0%</b></div><input type="range" id="compCropL" min="0" max="75" value="0" style="width:100%"></div>
+          <div><div style="display:flex;justify-content:space-between;font-size:11px"><span>Right Crop</span><b id="compCropRLbl">0%</b></div><input type="range" id="compCropR" min="0" max="75" value="0" style="width:100%"></div>
+        </div>
+        <p style="margin:6px 0 0;font-size:11px;color:var(--text-secondary)">Tip: You can also drag the Top, Bottom, Left, or Right edge handle directly on the canvas — the opposite side stays 100% locked!</p>
+      </div>
+
+      <!-- Cutout & Layer Extraction -->
+      <div style="background:var(--bg-app);border:1px solid var(--border);border-radius:12px;padding:10px;display:flex;flex-direction:column;gap:8px">
+        <span style="font-size:12px;font-weight:800;color:#A78BFA">Cutout & Extract (القص والتركيب)</span>
+        <div class="grid-2" style="gap:6px">
+          <button class="action-btn primary" id="btnCompRemoveBg">Smart Remove BG</button>
+          <button class="action-btn" id="btnCompExtractSel">Extract Selection -> Layer</button>
+        </div>
+        <div class="grid-2" style="gap:6px">
+          <button class="action-btn" id="btnCompUploadBg" style="border-color:rgba(0,212,255,0.45);color:#00D4FF">+ Upload New Background</button>
+          <button class="action-btn" id="btnCompColorMatch">Auto Color Match Scene</button>
+        </div>
+        <div class="grid-2" style="gap:6px">
+          <button class="mini-btn" id="btnCompDefringe">Defringe & Soften Edges</button>
+          <button class="mini-btn" id="btnCompGroundShadow">+ Realistic Ground Shadow</button>
+        </div>
+      </div>
+
+      <!-- Seamless Gradient Fade Mask for Double Exposure / Photo Blending -->
+      <div style="background:var(--bg-app);border:1px solid var(--border);border-radius:12px;padding:10px;display:flex;flex-direction:column;gap:8px">
+        <span style="font-size:12px;font-weight:800;color:#34D399">Seamless Edge Fade & Double Exposure (تلاشي ودمج الصور)</span>
+        <div class="grid-4" style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px">
+          <button class="mini-btn" data-fade-edge="top">Fade Top</button>
+          <button class="mini-btn" data-fade-edge="bottom">Fade Bottom</button>
+          <button class="mini-btn" data-fade-edge="left">Fade Left</button>
+          <button class="mini-btn" data-fade-edge="right">Fade Right</button>
+        </div>
+        <div class="grid-4" style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px">
+          <button class="mini-btn" data-blend-quick="source-over">Normal</button>
+          <button class="mini-btn" data-blend-quick="screen">Screen (2x Exp)</button>
+          <button class="mini-btn" data-blend-quick="multiply">Multiply</button>
+          <button class="mini-btn" data-blend-quick="overlay">Overlay</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- V3.1 PRO STUDIOS: CINEMATIC LUTS, PHOTO COLLAGE GRID, CUSTOM WATERMARK -->
+<div class="modal-backdrop" id="lutModal">
+  <div class="modal-card" style="width:min(480px,94vw)">
+    <div class="modal-header">
+      <span class="modal-title">Cinematic Color Grading LUTs (Lx LuminaLab)</span>
+      <button class="icon-btn" id="btnCloseLut" aria-label="Close">×</button>
+    </div>
+    <div class="duotone-preset-grid" id="lutPresetGrid"></div>
+    <div style="margin-bottom:12px">
+      <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:4px">
+        <span>LUT Strength</span><b id="lutStrengthLbl">85%</b>
+      </div>
+      <input type="range" id="lutStrengthRange" min="15" max="100" value="85" style="width:100%">
+    </div>
+    <div class="grid-2" style="gap:8px">
+      <button class="mini-btn" id="btnCancelLut">Cancel</button>
+      <button class="pill-btn primary" id="btnApplyLut" style="justify-content:center">Apply LUT Grade</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="collageModal">
+  <div class="modal-card" style="width:min(480px,94vw)">
+    <div class="modal-header">
+      <span class="modal-title">Smart Photo Collage & Grid Builder</span>
+      <button class="icon-btn" id="btnCloseCollage" aria-label="Close">×</button>
+    </div>
+    <div class="pattern-grid" id="collagePresetGrid">
+      <button class="pattern-chip active" data-col="2v">2 Split V</button>
+      <button class="pattern-chip" data-col="2h">2 Split H</button>
+      <button class="pattern-chip" data-col="3ed">3 Editorial</button>
+      <button class="pattern-chip" data-col="4sq">4 Grid</button>
+      <button class="pattern-chip" data-col="hero2">Hero + 2</button>
+      <button class="pattern-chip" data-col="polaroid">Polaroid Trio</button>
+    </div>
+    <div class="grid-2" style="gap:8px;margin-bottom:12px">
+      <div><div style="display:flex;justify-content:space-between;font-size:11px"><span>Frame Gap</span><b id="colGapLbl">24px</b></div><input type="range" id="colGapRange" min="0" max="64" value="24" style="width:100%"></div>
+      <div><div style="display:flex;justify-content:space-between;font-size:11px"><span>Corner Radius</span><b id="colRadLbl">18px</b></div><input type="range" id="colRadRange" min="0" max="60" value="18" style="width:100%"></div>
+    </div>
+    <button class="pill-btn primary" id="btnBuildCollage" style="width:100%;justify-content:center">Build Collage Layout on Canvas</button>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="v31WatermarkModal">
+  <div class="modal-card" style="width:min(440px,94vw)">
+    <div class="modal-header">
+      <span class="modal-title">Custom Watermark & Proof Stamp</span>
+      <button class="icon-btn" id="v31BtnCloseWatermark" aria-label="Close">×</button>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:12px">
+      <input type="text" id="v31WmTextInput" class="input-ctrl" value="NUMOTIX · PREVIEW" placeholder="Watermark text...">
+      <div class="grid-2" style="gap:8px">
+        <label class="field-label" style="display:flex;flex-direction:column;gap:4px">
+          <span>Color</span>
+          <input type="color" id="v31WmColorInput" value="#FFFFFF" style="width:100%;height:34px;border-radius:8px;border:1px solid var(--border);background:none">
+        </label>
+        <div><div style="display:flex;justify-content:space-between;font-size:11px"><span>Opacity</span><b id="v31WmOpLbl">22%</b></div><input type="range" id="v31WmOpRange" min="5" max="75" value="22" style="width:100%"></div>
+      </div>
+      <div><div style="display:flex;justify-content:space-between;font-size:11px"><span>Angle</span><b id="v31WmAngLbl">-30°</b></div><input type="range" id="v31WmAngRange" min="-60" max="60" value="-30" style="width:100%"></div>
+    </div>
+    <button class="pill-btn primary" id="v31BtnApplyWatermark" style="width:100%;justify-content:center">Stamp Tiled Watermark Layer</button>
+  </div>
+</div>
+
+
+<!-- V3.2 FLOATING VISUAL CROP BAR & RIGHT-CLICK CONTEXT MENU -->
+
+
+<div class="v32-ctx-menu" id="v32CtxMenu" role="menu">
+  <button class="v32-ctx-item" data-v32-act="crop"><span>Crop Photo / قص الصورة</span><span style="opacity:.6">DblClick</span></button>
+  <button class="v32-ctx-item" data-v32-act="composite"><span>Cutout & Composite / قص وتركيب</span></button>
+  <div class="v32-ctx-sep"></div>
+  <button class="v32-ctx-item" data-v32-act="dup"><span>Duplicate / تكرار</span><span style="opacity:.6">Ctrl+J</span></button>
+  <button class="v32-ctx-item" data-v32-act="copy-style"><span>Copy Style / نسخ التنسيق</span></button>
+  <button class="v32-ctx-item" data-v32-act="paste-style"><span>Paste Style / لصق التنسيق</span></button>
+  <div class="v32-ctx-sep"></div>
+  <button class="v32-ctx-item" data-v32-act="front"><span>Bring to Front / للأمام</span></button>
+  <button class="v32-ctx-item" data-v32-act="back"><span>Send to Back / للخلف</span></button>
+  <button class="v32-ctx-item" data-v32-act="fliph"><span>Flip Horizontal / قلب أفقي</span></button>
+  <button class="v32-ctx-item" data-v32-act="flipv"><span>Flip Vertical / قلب رأسي</span></button>
+  <button class="v32-ctx-item" data-v32-act="lock"><span>Lock / Unlock / قفل</span></button>
+  <div class="v32-ctx-sep"></div>
+  <button class="v32-ctx-item danger" data-v32-act="del"><span>Delete / حذف</span><span style="opacity:.6">Del</span></button>
+</div>
+
+
+<!-- V4.0 PRO STUDIOS HUB MODAL -->
+<div class="modal-backdrop" id="v40HubModal">
+  <div class="modal-card" style="width:min(680px,95vw);max-height:88vh;overflow-y:auto">
+    <div class="modal-header">
+      <span class="modal-title">NUMOTIX V4.0 Pro Studios Hub</span>
+      <button class="icon-btn" id="v40CloseHub" aria-label="Close">×</button>
+    </div>
+    <div class="v40-section-lbl">New V4.0 Creative Engines</div>
+    <div class="v40-hub-grid">
+      <button class="v40-hub-card v40-new" id="v40LaunchMesh">
+        <span class="v40-hub-badge">New</span>
+        <span class="v40-hub-title">Mesh &amp; Aurora BG</span>
+        <span class="v40-hub-sub">4-stop luxury mesh gradients &amp; grain</span>
+      </button>
+      <button class="v40-hub-card v40-new" id="v40LaunchFx">
+        <span class="v40-hub-badge">New</span>
+        <span class="v40-hub-title">FX Lab (Glitch &amp; Pixel)</span>
+        <span class="v40-hub-sub">RGB shift, halftone, pixel art, emboss</span>
+      </button>
+      <button class="v40-hub-card v40-new" id="v40LaunchChart">
+        <span class="v40-hub-badge">New</span>
+        <span class="v40-hub-title">Charts &amp; Infographics</span>
+        <span class="v40-hub-sub">Bar, donut &amp; line charts as PNG layers</span>
+      </button>
+      <button class="v40-hub-card v40-new" id="v40LaunchBarcode">
+        <span class="v40-hub-badge">New</span>
+        <span class="v40-hub-title">Barcode Studio</span>
+        <span class="v40-hub-sub">Scannable Code-128 packaging barcodes</span>
+      </button>
+      <button class="v40-hub-card v40-new" id="v40LaunchAlign">
+        <span class="v40-hub-badge">New</span>
+        <span class="v40-hub-title">Align &amp; Safe Zones</span>
+        <span class="v40-hub-sub">Distribute, Reels safe zone, Golden Ratio</span>
+      </button>
+      <button class="v40-hub-card v40-new" id="v45LaunchMockup">
+        <span class="v40-hub-badge">New V4.5</span>
+        <span class="v40-hub-title">Smart Mockups 3D</span>
+        <span class="v40-hub-sub">Phone, laptop, poster frame &amp; box</span>
+      </button>
+      <button class="v40-hub-card v40-new" id="v45LaunchBadge">
+        <span class="v40-hub-badge">New V4.5</span>
+        <span class="v40-hub-title">Promo Badge Studio</span>
+        <span class="v40-hub-sub">Sale seals, glass pills &amp; gold ribbons</span>
+      </button>
+      <button class="v40-hub-card v40-new" id="v45LaunchPalette">
+        <span class="v40-hub-badge">New V4.5</span>
+        <span class="v40-hub-title">Color Harmonies</span>
+        <span class="v40-hub-sub">Extract canvas colors &amp; pro palettes</span>
+      </button>
+      <button class="v40-hub-card v40-new" id="v45LaunchLogoStamp">
+        <span class="v40-hub-badge">Transparent</span>
+        <span class="v40-hub-title">Stamp NUMOTIX Logo</span>
+        <span class="v40-hub-sub">1-click transparent official logo</span>
+      </button>
+      <button class="v40-hub-card v40-new" id="v50LaunchTextFx">
+        <span class="v40-hub-badge">New V5.0</span>
+        <span class="v40-hub-title">3D &amp; Neon Text FX</span>
+        <span class="v40-hub-sub">Gold 3D, neon glow, curved arc titles</span>
+      </button>
+      <button class="v40-hub-card v40-new" id="v50LaunchLight">
+        <span class="v40-hub-badge">New V5.0</span>
+        <span class="v40-hub-title">Bokeh &amp; Light Leaks</span>
+        <span class="v40-hub-sub">Lens flares, golden bokeh &amp; sparkle</span>
+      </button>
+      <button class="v40-hub-card v40-new" id="v50LaunchResize">
+        <span class="v40-hub-badge">New V5.0</span>
+        <span class="v40-hub-title">Smart Size Presets</span>
+        <span class="v40-hub-sub">12 social, print &amp; 4K auto-fit sizes</span>
+      </button>
+      <button class="v40-hub-card v40-new" id="v50LaunchExport">
+        <span class="v40-hub-badge">New V5.0</span>
+        <span class="v40-hub-title">HD Retina Export</span>
+        <span class="v40-hub-sub">1x/2x/3x PNG/JPG/WebP &amp; Copy</span>
+      </button>
+      <button class="v40-hub-card v40-new" id="v55LaunchQr">
+        <span class="v40-hub-badge">New V5.5</span>
+        <span class="v40-hub-title">Pro QR Designer</span>
+        <span class="v40-hub-sub">Styled scannable QR codes &amp; dots</span>
+      </button>
+      <button class="v40-hub-card v40-new" id="v55LaunchQuote">
+        <span class="v40-hub-badge">New V5.5</span>
+        <span class="v40-hub-title">Instant Ad Templates</span>
+        <span class="v40-hub-sub">1-click editable social &amp; promo cards</span>
+      </button>
+      <button class="v40-hub-card v40-new" id="v55LaunchFrame">
+        <span class="v40-hub-badge">New V5.5</span>
+        <span class="v40-hub-title">Polaroid &amp; Frames</span>
+        <span class="v40-hub-sub">Polaroid, 35mm film, gallery &amp; neon</span>
+      </button>
+      <button class="v40-hub-card v40-new" id="v55LaunchAutoEnh">
+        <span class="v40-hub-badge">1-Click AI</span>
+        <span class="v40-hub-title">Smart Auto-Enhance</span>
+        <span class="v40-hub-sub">Instant contrast, tone &amp; vibrance</span>
+      </button>
+    </div>
+    <div class="v40-section-lbl">Core NUMOTIX Studios</div>
+    <div class="v40-hub-grid">
+      <button class="v40-hub-card" id="v40LaunchComposite">
+        <span class="v40-hub-title">Cutout &amp; Composite</span>
+        <span class="v40-hub-sub">Extract subject, swap BG, color match</span>
+      </button>
+      <button class="v40-hub-card" id="v40LaunchRemoveBg">
+        <span class="v40-hub-title">Remove Background</span>
+        <span class="v40-hub-sub">Smart AI &amp; anti-leak border cutout</span>
+      </button>
+      <button class="v40-hub-card" id="v40LaunchLut">
+        <span class="v40-hub-title">Cinematic LUTs</span>
+        <span class="v40-hub-sub">8 film &amp; commercial color grades</span>
+      </button>
+      <button class="v40-hub-card" id="v40LaunchCollage">
+        <span class="v40-hub-title">Photo Collage Grid</span>
+        <span class="v40-hub-sub">Multi-photo smart layout builder</span>
+      </button>
+      <button class="v40-hub-card" id="v40LaunchDuotone">
+        <span class="v40-hub-title">Duotone Map</span>
+        <span class="v40-hub-sub">Two-tone editorial color mapping</span>
+      </button>
+      <button class="v40-hub-card" id="v40LaunchPattern">
+        <span class="v40-hub-title">Seamless Patterns</span>
+        <span class="v40-hub-sub">Geometric &amp; textured backdrops</span>
+      </button>
+      <button class="v40-hub-card" id="v40LaunchTransform">
+        <span class="v40-hub-title">Free Transform</span>
+        <span class="v40-hub-sub">Skew, perspective &amp; precision rotate</span>
+      </button>
+      <button class="v40-hub-card" id="v40LaunchWatermark">
+        <span class="v40-hub-title">Watermark Studio</span>
+        <span class="v40-hub-sub">Tiled or corner brand protection</span>
+      </button>
+      <button class="v40-hub-card" id="v40LaunchCmd">
+        <span class="v40-hub-title">Command Palette</span>
+        <span class="v40-hub-sub">Search any action (Ctrl+K)</span>
+      </button>
+    </div>
+    <div style="margin-top:12px;font-size:11px;color:#94A3B8;display:flex;flex-wrap:wrap;gap:10px;border-top:1px solid rgba(255,255,255,0.08);padding-top:9px">
+      <span>Keys <b>1–9 / 0</b>: Layer Opacity</span>
+      <span><b>[ / ]</b>: Brush Size</span>
+      <span><b>\</b>: Before / After</span>
+      <span><b>Space + Drag</b>: Pan</span>
+    </div>
+  </div>
+</div>
+
+<!-- V4.0 MESH GRADIENT & AURORA STUDIO MODAL -->
+<div class="modal-backdrop" id="v40MeshModal">
+  <div class="modal-card" style="width:min(520px,95vw);max-height:88vh;overflow-y:auto">
+    <div class="modal-header">
+      <span class="modal-title">Mesh Gradient &amp; Aurora Studio</span>
+      <button class="icon-btn" id="v40CloseMesh" aria-label="Close">×</button>
+    </div>
+    <div class="v40-preview-wrap">
+      <canvas id="v40MeshPreview" width="340" height="200"></canvas>
+    </div>
+    <div class="v40-preset-row" id="v40MeshPresets"></div>
+    <div class="v40-swatch-row">
+      <label class="v40-swatch-item"><span>Base</span><input type="color" id="v40MeshC0" value="#070B14"></label>
+      <label class="v40-swatch-item"><span>Orb 1</span><input type="color" id="v40MeshC1" value="#00D4FF"></label>
+      <label class="v40-swatch-item"><span>Orb 2</span><input type="color" id="v40MeshC2" value="#4F46E5"></label>
+      <label class="v40-swatch-item"><span>Orb 3</span><input type="color" id="v40MeshC3" value="#EC4899"></label>
+    </div>
+    <div class="grid-2" style="gap:10px;margin-bottom:10px">
+      <label class="field-label"><span>Spread: <b id="v40MeshSpreadVal">72%</b></span><input type="range" id="v40MeshSpread" min="35" max="115" value="72"></label>
+      <label class="field-label"><span>Film Grain: <b id="v40MeshGrainVal">14</b></span><input type="range" id="v40MeshGrain" min="0" max="45" value="14"></label>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <button class="btn-secondary" id="v40MeshRandom" style="flex:1">Randomize Orbs</button>
+      <button class="btn-secondary" id="v40MeshAddLayer" style="flex:1">Add as Layer</button>
+      <button class="btn-primary" id="v40MeshApplyBg" style="flex:1">Set Canvas BG</button>
+    </div>
+  </div>
+</div>
+
+<!-- V4.0 FX LAB (GLITCH, CHROMATIC, PIXEL ART, HALFTONE) MODAL -->
+<div class="modal-backdrop" id="v40FxModal">
+  <div class="modal-card" style="width:min(540px,95vw);max-height:88vh;overflow-y:auto">
+    <div class="modal-header">
+      <span class="modal-title">FX Lab — Glitch, RGB &amp; Pixel Art</span>
+      <button class="icon-btn" id="v40CloseFx" aria-label="Close">×</button>
+    </div>
+    <div class="v40-preview-wrap">
+      <canvas id="v40FxPreview" width="360" height="220"></canvas>
+    </div>
+    <div class="v40-preset-row" id="v40FxGrid">
+      <button class="v40-preset-btn active" data-fx="chromatic">RGB Shift</button>
+      <button class="v40-preset-btn" data-fx="glitch">Cyber Glitch</button>
+      <button class="v40-preset-btn" data-fx="pixel">Pixel Art</button>
+      <button class="v40-preset-btn" data-fx="halftone">Halftone</button>
+      <button class="v40-preset-btn" data-fx="emboss">3D Emboss</button>
+      <button class="v40-preset-btn" data-fx="posterize">Posterize</button>
+      <button class="v40-preset-btn" data-fx="solarize">Solarize</button>
+      <button class="v40-preset-btn" data-fx="invert">Negative</button>
+    </div>
+    <div style="margin-bottom:12px">
+      <label class="field-label"><span>Effect Intensity: <b id="v40FxAmtVal">45%</b></span><input type="range" id="v40FxAmt" min="5" max="100" value="45"></label>
+    </div>
+    <div style="display:flex;gap:8px">
+      <button class="btn-secondary" id="v40FxReset" style="flex:1">Reset Original</button>
+      <button class="btn-primary" id="v40FxApply" style="flex:2">Apply Effect to Photo</button>
+    </div>
+  </div>
+</div>
+
+<!-- V4.0 SMART CHARTS & INFOGRAPHICS MODAL -->
+<div class="modal-backdrop" id="v40ChartModal">
+  <div class="modal-card" style="width:min(540px,95vw);max-height:88vh;overflow-y:auto">
+    <div class="modal-header">
+      <span class="modal-title">Smart Charts &amp; Infographics</span>
+      <button class="icon-btn" id="v40CloseChart" aria-label="Close">×</button>
+    </div>
+    <div class="v40-preview-wrap">
+      <canvas id="v40ChartPreview" width="380" height="220"></canvas>
+    </div>
+    <div class="grid-2" style="gap:8px;margin-bottom:8px">
+      <label class="field-label"><span>Chart Type</span>
+        <select id="v40ChartType" class="text-input">
+          <option value="bar">Bar Chart</option>
+          <option value="donut">Donut Chart</option>
+          <option value="line">Line &amp; Area Chart</option>
+        </select>
+      </label>
+      <label class="field-label"><span>Color Palette</span>
+        <select id="v40ChartTheme" class="text-input">
+          <option value="cyan">NUMOTIX Cyan</option>
+          <option value="gold">Executive Gold</option>
+          <option value="emerald">Emerald Growth</option>
+          <option value="sunset">Sunset Coral</option>
+        </select>
+      </label>
+    </div>
+    <label class="field-label" style="margin-bottom:8px"><span>Chart Title</span>
+      <input type="text" id="v40ChartTitle" class="text-input" value="Q4 Revenue Growth">
+    </label>
+    <div class="grid-2" style="gap:8px;margin-bottom:8px">
+      <label class="field-label"><span>Labels (comma-separated)</span>
+        <input type="text" id="v40ChartLabels" class="text-input" value="Oct, Nov, Dec, Jan">
+      </label>
+      <label class="field-label"><span>Values (comma-separated)</span>
+        <input type="text" id="v40ChartValues" class="text-input" value="42, 68, 84, 96">
+      </label>
+    </div>
+    <label class="v40-toggle-row">
+      <span>Light Labels (for Dark Backgrounds)</span>
+      <input type="checkbox" id="v40ChartLightText" checked>
+    </label>
+    <button class="btn-primary" id="v40ChartAdd" style="width:100%">Add Transparent Chart Layer</button>
+  </div>
+</div>
+
+<!-- V4.0 CODE-128 BARCODE STUDIO MODAL -->
+<div class="modal-backdrop" id="v40BarcodeModal">
+  <div class="modal-card" style="width:min(480px,95vw);max-height:88vh;overflow-y:auto">
+    <div class="modal-header">
+      <span class="modal-title">Pro Code-128 Barcode Studio</span>
+      <button class="icon-btn" id="v40CloseBarcode" aria-label="Close">×</button>
+    </div>
+    <div class="v40-preview-wrap">
+      <canvas id="v40BarcodePreview" width="360" height="140"></canvas>
+    </div>
+    <label class="field-label" style="margin-bottom:8px"><span>Barcode Value (Code-128B)</span>
+      <input type="text" id="v40BarcodeText" class="text-input" value="NUMOTIX-2026" maxlength="32">
+    </label>
+    <div class="grid-2" style="gap:8px;margin-bottom:8px">
+      <label class="v40-swatch-item"><span>Bar Color</span><input type="color" id="v40BarcodeFg" value="#0F172A"></label>
+      <label class="v40-swatch-item"><span>Background</span><input type="color" id="v40BarcodeBg" value="#FFFFFF"></label>
+    </div>
+    <label class="v40-toggle-row">
+      <span>Transparent Background</span>
+      <input type="checkbox" id="v40BarcodeTrans">
+    </label>
+    <label class="v40-toggle-row">
+      <span>Show Human-Readable Text</span>
+      <input type="checkbox" id="v40BarcodeShowText" checked>
+    </label>
+    <button class="btn-primary" id="v40BarcodeAdd" style="width:100%">Add Barcode Layer to Canvas</button>
+  </div>
+</div>
+
+<!-- V4.0 ALIGN, DISTRIBUTE & SAFE ZONES MODAL -->
+<div class="modal-backdrop" id="v40AlignModal">
+  <div class="modal-card" style="width:min(470px,95vw);max-height:88vh;overflow-y:auto">
+    <div class="modal-header">
+      <span class="modal-title">Smart Align &amp; Composition Overlays</span>
+      <button class="icon-btn" id="v40CloseAlign" aria-label="Close">×</button>
+    </div>
+    <div class="v40-section-lbl">Align Selected Layer to Canvas</div>
+    <div class="v40-align-grid">
+      <button class="v40-preset-btn" data-align="left">Align Left</button>
+      <button class="v40-preset-btn" data-align="centerH">Center H</button>
+      <button class="v40-preset-btn" data-align="right">Align Right</button>
+      <button class="v40-preset-btn" data-align="top">Align Top</button>
+      <button class="v40-preset-btn" data-align="centerV">Middle V</button>
+      <button class="v40-preset-btn" data-align="bottom">Align Bottom</button>
+      <button class="v40-preset-btn" data-align="centerBoth">Exact Center</button>
+      <button class="v40-preset-btn" data-align="fitW">Fit Width</button>
+      <button class="v40-preset-btn" data-align="fitH">Fit Height</button>
+    </div>
+    <div class="v40-section-lbl">Distribute All Visible Layers</div>
+    <div class="grid-2" style="gap:8px;margin-bottom:10px">
+      <button class="btn-secondary" id="v40DistH">Distribute Horizontally</button>
+      <button class="btn-secondary" id="v40DistV">Distribute Vertically</button>
+    </div>
+    <div class="v40-section-lbl">Non-Destructive Viewport Overlays (Never Exported)</div>
+    <label class="v40-toggle-row">
+      <span>Reels / TikTok / Shorts Safe Zone</span>
+      <input type="checkbox" id="v40OvSafeZone">
+    </label>
+    <label class="v40-toggle-row">
+      <span>Golden Ratio Grid &amp; Phi Spiral (1:1.618)</span>
+      <input type="checkbox" id="v40OvGolden">
+    </label>
+    <label class="v40-toggle-row">
+      <span>Precision Center Crosshair</span>
+      <input type="checkbox" id="v40OvCrosshair">
+    </label>
+  </div>
+</div>
+
+
+<!-- V4.5 SMART MOCKUP STUDIO MODAL -->
+<div class="modal-backdrop" id="v45MockupModal">
+  <div class="modal-card" style="width:min(560px,95vw);max-height:88vh;overflow-y:auto">
+    <div class="modal-header">
+      <span class="modal-title">Smart Device &amp; Print Mockup Studio</span>
+      <button class="icon-btn" id="v45CloseMockup" aria-label="Close">×</button>
+    </div>
+    <div class="v40-preview-wrap">
+      <canvas id="v45MockupPreview" width="440" height="280"></canvas>
+    </div>
+    <div class="v40-preset-row" id="v45MockupTypes">
+      <button class="v40-preset-btn active" data-mock="phone">Smartphone</button>
+      <button class="v40-preset-btn" data-mock="laptop">Laptop Screen</button>
+      <button class="v40-preset-btn" data-mock="frame">Gallery Frame</button>
+      <button class="v40-preset-btn" data-mock="card">3D Glass Card</button>
+    </div>
+    <div class="grid-2" style="gap:8px;margin-bottom:10px">
+      <label class="v40-swatch-item"><span>Backdrop Color 1</span><input type="color" id="v45MockBg1" value="#0B1120"></label>
+      <label class="v40-swatch-item"><span>Backdrop Color 2</span><input type="color" id="v45MockBg2" value="#1E293B"></label>
+    </div>
+    <div style="display:flex;gap:8px">
+      <button class="btn-secondary" id="v45MockAddLayer" style="flex:1">Add to Canvas</button>
+      <button class="btn-primary" id="v45MockExport" style="flex:1">Download HD Mockup PNG</button>
+    </div>
+  </div>
+</div>
+
+<!-- V4.5 PROMO & BRAND BADGE STUDIO MODAL -->
+<div class="modal-backdrop" id="v45BadgeModal">
+  <div class="modal-card" style="width:min(500px,95vw);max-height:88vh;overflow-y:auto">
+    <div class="modal-header">
+      <span class="modal-title">Promo &amp; Brand Badge Studio</span>
+      <button class="icon-btn" id="v45CloseBadge" aria-label="Close">×</button>
+    </div>
+    <div class="v40-preview-wrap">
+      <canvas id="v45BadgePreview" width="320" height="180"></canvas>
+    </div>
+    <div class="v40-preset-row" id="v45BadgeShapes">
+      <button class="v40-preset-btn active" data-shape="pill">Neon Pill</button>
+      <button class="v40-preset-btn" data-shape="star">Sale Starburst</button>
+      <button class="v40-preset-btn" data-shape="ribbon">Gold Ribbon</button>
+      <button class="v40-preset-btn" data-shape="glass">Glass Tag</button>
+    </div>
+    <div class="grid-2" style="gap:8px;margin-bottom:8px">
+      <label class="field-label"><span>Main Text</span><input type="text" id="v45BadgeMain" class="text-input" value="50% OFF"></label>
+      <label class="field-label"><span>Sub Text</span><input type="text" id="v45BadgeSub" class="text-input" value="LIMITED OFFER"></label>
+    </div>
+    <div class="grid-2" style="gap:8px;margin-bottom:10px">
+      <label class="v40-swatch-item"><span>Primary Color</span><input type="color" id="v45BadgeC1" value="#00D4FF"></label>
+      <label class="v40-swatch-item"><span>Accent / Text</span><input type="color" id="v45BadgeC2" value="#05101A"></label>
+    </div>
+    <button class="btn-primary" id="v45BadgeAdd" style="width:100%">Add Transparent Badge to Canvas</button>
+  </div>
+</div>
+
+<!-- V4.5 SMART COLOR PALETTE & HARMONIES MODAL -->
+<div class="modal-backdrop" id="v45PaletteModal">
+  <div class="modal-card" style="width:min(520px,95vw);max-height:88vh;overflow-y:auto">
+    <div class="modal-header">
+      <span class="modal-title">Smart Color Palette &amp; Harmonies</span>
+      <button class="icon-btn" id="v45ClosePalette" aria-label="Close">×</button>
+    </div>
+    <div class="grid-2" style="gap:8px;margin-bottom:8px">
+      <label class="v40-swatch-item"><span>Seed Color</span><input type="color" id="v45PalSeed" value="#00D4FF"></label>
+      <label class="field-label"><span>Harmony Rule</span>
+        <select id="v45PalMode" class="text-input">
+          <option value="analogous">Analogous (Smooth)</option>
+          <option value="complementary">Complementary (Bold)</option>
+          <option value="triadic">Triadic (Vibrant)</option>
+          <option value="mono">Luxury Monochromatic</option>
+          <option value="extract">Extract From Canvas</option>
+        </select>
+      </label>
+    </div>
+    <div class="v45-swatch-grid" id="v45PalSwatches"></div>
+    <button class="btn-secondary" id="v45PalApplyGrad" style="width:100%">Apply Palette as Canvas Gradient</button>
+  </div>
+</div>
+
+
+<!-- V5.0 3D & NEON TYPOGRAPHY FX STUDIO MODAL -->
+<div class="modal-backdrop" id="v50TextFxModal">
+  <div class="modal-card" style="width:min(540px,95vw);max-height:88vh;overflow-y:auto">
+    <div class="modal-header">
+      <span class="modal-title">3D, Neon &amp; Curved Typography Studio</span>
+      <button class="icon-btn" id="v50CloseTextFx" aria-label="Close">×</button>
+    </div>
+    <div class="v40-preview-wrap">
+      <canvas id="v50TextFxPreview" width="420" height="170"></canvas>
+    </div>
+    <div class="v40-preset-row" id="v50TextFxStyles">
+      <button class="v40-preset-btn active" data-tfx="neon">Neon Glow</button>
+      <button class="v40-preset-btn" data-tfx="gold3d">3D Gold</button>
+      <button class="v40-preset-btn" data-tfx="shadow">Long Shadow</button>
+      <button class="v40-preset-btn" data-tfx="arc">Curved Arc</button>
+    </div>
+    <label class="field-label" style="margin-bottom:8px"><span>Headline Text (Arabic or English)</span>
+      <input type="text" id="v50TextFxInput" class="text-input" value="NUMOTIX PRO">
+    </label>
+    <div class="grid-2" style="gap:8px;margin-bottom:8px">
+      <label class="v40-swatch-item"><span>Primary Color</span><input type="color" id="v50TextFxC1" value="#00D4FF"></label>
+      <label class="v40-swatch-item"><span>Accent / Glow</span><input type="color" id="v50TextFxC2" value="#4F46E5"></label>
+    </div>
+    <label class="field-label" style="margin-bottom:10px"><span>Depth / Curve Strength: <b id="v50TextFxDepthVal">55%</b></span>
+      <input type="range" id="v50TextFxDepth" min="10" max="100" value="55">
+    </label>
+    <button class="btn-primary" id="v50TextFxAdd" style="width:100%">Add Styled Typography Layer</button>
+  </div>
+</div>
+
+<!-- V5.0 BOKEH, LENS FLARE & LIGHT LEAKS MODAL -->
+<div class="modal-backdrop" id="v50LightModal">
+  <div class="modal-card" style="width:min(520px,95vw);max-height:88vh;overflow-y:auto">
+    <div class="modal-header">
+      <span class="modal-title">Bokeh, Lens Flare &amp; Light Leaks</span>
+      <button class="icon-btn" id="v50CloseLight" aria-label="Close">×</button>
+    </div>
+    <div class="v40-preview-wrap">
+      <canvas id="v50LightPreview" width="380" height="200"></canvas>
+    </div>
+    <div class="v40-preset-row" id="v50LightTypes">
+      <button class="v40-preset-btn active" data-lfx="bokeh">Gold Bokeh</button>
+      <button class="v40-preset-btn" data-lfx="flare">Cyan Flare</button>
+      <button class="v40-preset-btn" data-lfx="prism">Prism Leak</button>
+      <button class="v40-preset-btn" data-lfx="sparkle">Sparkle Dust</button>
+    </div>
+    <div class="grid-2" style="gap:8px;margin-bottom:10px">
+      <label class="v40-swatch-item"><span>Light Tint</span><input type="color" id="v50LightColor" value="#00D4FF"></label>
+      <label class="field-label"><span>Intensity: <b id="v50LightIntVal">70%</b></span><input type="range" id="v50LightInt" min="20" max="100" value="70"></label>
+    </div>
+    <div style="display:flex;gap:8px">
+      <button class="btn-secondary" id="v50LightShuffle" style="flex:1">Shuffle Lights</button>
+      <button class="btn-primary" id="v50LightAdd" style="flex:2">Add Light Overlay Layer</button>
+    </div>
+  </div>
+</div>
+
+<!-- V5.0 SMART SOCIAL & PRINT SIZE PRESETS MODAL -->
+<div class="modal-backdrop" id="v50ResizeModal">
+  <div class="modal-card" style="width:min(540px,95vw);max-height:88vh;overflow-y:auto">
+    <div class="modal-header">
+      <span class="modal-title">Smart Canvas Resizer — 12 Presets</span>
+      <button class="icon-btn" id="v50CloseResize" aria-label="Close">×</button>
+    </div>
+    <label class="v40-toggle-row" style="margin-bottom:10px">
+      <span>Auto-Scale &amp; Re-Center Existing Layers</span>
+      <input type="checkbox" id="v50ResizeAutoFit" checked>
+    </label>
+    <div class="v50-size-grid" id="v50SizeGrid">
+      <button class="v50-size-btn" data-w="1080" data-h="1080"><b>Instagram Post</b><span>1080 × 1080</span></button>
+      <button class="v50-size-btn" data-w="1080" data-h="1920"><b>Reels / TikTok</b><span>1080 × 1920</span></button>
+      <button class="v50-size-btn" data-w="1080" data-h="1350"><b>IG Portrait 4:5</b><span>1080 × 1350</span></button>
+      <button class="v50-size-btn" data-w="1280" data-h="720"><b>YouTube Thumb</b><span>1280 × 720</span></button>
+      <button class="v50-size-btn" data-w="1500" data-h="500"><b>X / Banner</b><span>1500 × 500</span></button>
+      <button class="v50-size-btn" data-w="1584" data-h="396"><b>LinkedIn Cover</b><span>1584 × 396</span></button>
+      <button class="v50-size-btn" data-w="820" data-h="312"><b>Facebook Cover</b><span>820 × 312</span></button>
+      <button class="v50-size-btn" data-w="1240" data-h="1754"><b>A4 Print Port.</b><span>1240 × 1754</span></button>
+      <button class="v50-size-btn" data-w="1754" data-h="1240"><b>A4 Landscape</b><span>1754 × 1240</span></button>
+      <button class="v50-size-btn" data-w="1050" data-h="600"><b>Business Card</b><span>1050 × 600</span></button>
+      <button class="v50-size-btn" data-w="1024" data-h="1024"><b>Brand Logo</b><span>1024 × 1024</span></button>
+      <button class="v50-size-btn" data-w="1920" data-h="1080"><b>Full HD 16:9</b><span>1920 × 1080</span></button>
+    </div>
+    <div class="grid-2" style="gap:8px;margin-bottom:8px">
+      <label class="field-label"><span>Custom Width (px)</span><input type="number" id="v50CustomW" class="text-input" value="1080" min="120" max="4096"></label>
+      <label class="field-label"><span>Custom Height (px)</span><input type="number" id="v50CustomH" class="text-input" value="1080" min="120" max="4096"></label>
+    </div>
+    <button class="btn-primary" id="v50ApplyCustomSize" style="width:100%">Apply Custom Size</button>
+  </div>
+</div>
+
+<!-- V5.0 INSTANT HD RETINA EXPORT & CLIPBOARD MODAL -->
+<div class="modal-backdrop" id="v50ExportModal">
+  <div class="modal-card" style="width:min(460px,95vw);max-height:88vh;overflow-y:auto">
+    <div class="modal-header">
+      <span class="modal-title">Instant HD Retina Export &amp; Copy</span>
+      <button class="icon-btn" id="v50CloseExport" aria-label="Close">×</button>
+    </div>
+    <div class="grid-2" style="gap:8px;margin-bottom:8px">
+      <label class="field-label"><span>Format</span>
+        <select id="v50ExpFmt" class="text-input">
+          <option value="image/png">PNG (Lossless / Transparent)</option>
+          <option value="image/jpeg">JPG (Compact Photo)</option>
+          <option value="image/webp">WebP (Ultra-Fast Web)</option>
+        </select>
+      </label>
+      <label class="field-label"><span>Resolution Scale</span>
+        <select id="v50ExpScale" class="text-input">
+          <option value="1">1× Standard</option>
+          <option value="2" selected>2× Retina HD</option>
+          <option value="3">3× Ultra Print</option>
+        </select>
+      </label>
+    </div>
+    <label class="field-label" style="margin-bottom:10px"><span>Quality: <b id="v50ExpQualVal">94%</b></span>
+      <input type="range" id="v50ExpQual" min="50" max="100" value="94">
+    </label>
+    <div style="display:flex;gap:8px">
+      <button class="btn-secondary" id="v50ExpCopy" style="flex:1">Copy to Clipboard</button>
+      <button class="btn-primary" id="v50ExpDownload" style="flex:1">Download HD File</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- V5.5 PRO QR CODE DESIGNER MODAL -->
+<div class="modal-backdrop" id="v55QrModal">
+  <div class="modal-card" style="width:min(480px,95vw);max-height:88vh;overflow-y:auto">
+    <div class="modal-header">
+      <span class="modal-title">Pro Styled QR Code Designer</span>
+      <button class="icon-btn" id="v55CloseQr" aria-label="Close">×</button>
+    </div>
+    <div class="v40-preview-wrap">
+      <canvas id="v55QrPreview" width="220" height="220"></canvas>
+    </div>
+    <label class="field-label" style="margin-bottom:8px"><span>URL, WhatsApp Link, or Text</span>
+      <input type="text" id="v55QrText" class="text-input" value="https://numotix.numotix-759.workers.dev/">
+    </label>
+    <div class="grid-2" style="gap:8px;margin-bottom:8px">
+      <label class="v40-swatch-item"><span>QR Color</span><input type="color" id="v55QrFg" value="#0F172A"></label>
+      <label class="v40-swatch-item"><span>Background</span><input type="color" id="v55QrBg" value="#FFFFFF"></label>
+    </div>
+    <label class="v40-toggle-row">
+      <span>Modern Rounded Dots Style</span>
+      <input type="checkbox" id="v55QrDots" checked>
+    </label>
+    <button class="btn-primary" id="v55QrAdd" style="width:100%">Add Styled QR Layer to Canvas</button>
+  </div>
+</div>
+
+<!-- V5.5 INSTANT SOCIAL & AD TEMPLATES MODAL -->
+<div class="modal-backdrop" id="v55QuoteModal">
+  <div class="modal-card" style="width:min(520px,95vw);max-height:88vh;overflow-y:auto">
+    <div class="modal-header">
+      <span class="modal-title">Instant Editable Ad &amp; Social Templates</span>
+      <button class="icon-btn" id="v55CloseQuote" aria-label="Close">×</button>
+    </div>
+    <div class="v40-preset-row" id="v55TplGrid">
+      <button class="v40-preset-btn active" data-tpl="launch">Product Launch</button>
+      <button class="v40-preset-btn" data-tpl="sale">Flash Sale</button>
+      <button class="v40-preset-btn" data-tpl="quote">Luxury Quote</button>
+      <button class="v40-preset-btn" data-tpl="arabic">إعلان عربي</button>
+    </div>
+    <label class="field-label" style="margin-bottom:8px"><span>Headline</span>
+      <input type="text" id="v55TplTitle" class="text-input" value="NEXT-GEN DESIGN">
+    </label>
+    <label class="field-label" style="margin-bottom:8px"><span>Subtitle</span>
+      <input type="text" id="v55TplSub" class="text-input" value="Built for creators — 100% private &amp; instant">
+    </label>
+    <div class="grid-2" style="gap:8px;margin-bottom:10px">
+      <label class="field-label"><span>CTA Pill Text</span><input type="text" id="v55TplCta" class="text-input" value="START NOW"></label>
+      <label class="v40-swatch-item"><span>Accent Color</span><input type="color" id="v55TplAccent" value="#00D4FF"></label>
+    </div>
+    <button class="btn-primary" id="v55TplApply" style="width:100%">Build Editable Template on Canvas</button>
+  </div>
+</div>
+
+<!-- V5.5 PHOTO FRAMES & POLAROID STUDIO MODAL -->
+<div class="modal-backdrop" id="v55FrameModal">
+  <div class="modal-card" style="width:min(500px,95vw);max-height:88vh;overflow-y:auto">
+    <div class="modal-header">
+      <span class="modal-title">Polaroid &amp; Artistic Frames Studio</span>
+      <button class="icon-btn" id="v55CloseFrame" aria-label="Close">×</button>
+    </div>
+    <div class="v40-preview-wrap">
+      <canvas id="v55FramePreview" width="280" height="240"></canvas>
+    </div>
+    <div class="v40-preset-row" id="v55FrameTypes">
+      <button class="v40-preset-btn active" data-fr="polaroid">Polaroid</button>
+      <button class="v40-preset-btn" data-fr="film">35mm Film</button>
+      <button class="v40-preset-btn" data-fr="gallery">Museum Mat</button>
+      <button class="v40-preset-btn" data-fr="neon">Neon Frame</button>
+    </div>
+    <label class="field-label" style="margin-bottom:10px"><span>Frame Caption (for Polaroid / Gallery)</span>
+      <input type="text" id="v55FrameCaption" class="text-input" value="NUMOTIX STUDIO · 2026">
+    </label>
+    <button class="btn-primary" id="v55FrameAdd" style="width:100%">Add Framed Overlay to Canvas</button>
+  </div>
+</div>
